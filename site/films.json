@@ -1,6 +1,6 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-11-29T19:11:26.284Z",
+  "scrapedAt": "2026-11-30T10:31:37.113Z",
   "films": [
     {
       "id": 238,
@@ -30,6 +30,14 @@
           "tags": []
         },
         {
+          "date": "2026-12-03",
+          "time": "16:00",
+          "label": "4:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2197",
+          "tags": []
+        },
+        {
           "date": "2026-12-05",
           "time": "13:30",
           "label": "1:30 pm",
@@ -51,6 +59,16 @@
           "label": "7:30 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2178",
+          "tags": [
+            "4K"
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "time": "19:10",
+          "label": "7:10 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2194",
           "tags": [
             "4K"
           ]
@@ -93,6 +111,14 @@
           "tags": [
             "LastChance"
           ]
+        },
+        {
+          "date": "2026-12-09",
+          "time": "16:30",
+          "label": "4:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2204",
+          "tags": []
         }
       ]
     },
@@ -121,6 +147,16 @@
           "label": "5:00 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2157",
+          "tags": [
+            "4K"
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "time": "16:30",
+          "label": "4:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2199",
           "tags": [
             "4K"
           ]
@@ -172,6 +208,14 @@
           "label": "6:00 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2159",
+          "tags": []
+        },
+        {
+          "date": "2026-12-08",
+          "time": "17:30",
+          "label": "5:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2201",
           "tags": []
         }
       ]
@@ -235,6 +279,14 @@
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2154",
           "tags": []
+        },
+        {
+          "date": "2026-12-05",
+          "time": "17:40",
+          "label": "5:40 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2200",
+          "tags": []
         }
       ]
     },
@@ -263,6 +315,22 @@
           "label": "4:30 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2161",
+          "tags": []
+        },
+        {
+          "date": "2026-12-03",
+          "time": "16:30",
+          "label": "4:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2196",
+          "tags": []
+        },
+        {
+          "date": "2026-12-08",
+          "time": "16:30",
+          "label": "4:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2202",
           "tags": []
         }
       ]
@@ -385,6 +453,16 @@
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2160",
           "tags": []
+        },
+        {
+          "date": "2026-12-03",
+          "time": "17:00",
+          "label": "5:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2198",
+          "tags": [
+            "4K"
+          ]
         }
       ]
     },
@@ -810,6 +888,36 @@
       ]
     },
     {
+      "id": 195,
+      "slug": "the-violinist",
+      "title": "The Violinist",
+      "url": "https://filmhouse.sg/film/195/the-violinist",
+      "poster": "https://cdn.taposapp.com/poster/600x900/hizkErfZRQpX5NXDgNGg2AHiHLBEjN_oVmG8oxoUKWU.jpg",
+      "year": "2026",
+      "runtime": "114mins",
+      "rating": "PG",
+      "genre": "Animation",
+      "directors": [
+        "Ervin Han",
+        "Raúl García"
+      ],
+      "cast": [
+        "Tan Kheng Hua",
+        "Kazuya Tanabe",
+        "Adrian Pang"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-08",
+          "time": "16:50",
+          "label": "4:50 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2203",
+          "tags": []
+        }
+      ]
+    },
+    {
       "id": 241,
       "slug": "children-of-men-20th-anniversary",
       "title": "Children of Men (20th Anniversary)",
@@ -830,8 +938,8 @@
       "showings": [
         {
           "date": "2026-12-08",
-          "time": "20:00",
-          "label": "8:00 pm",
+          "time": "20:30",
+          "label": "8:30 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2195",
           "tags": []
