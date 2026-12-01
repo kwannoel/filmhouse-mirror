@@ -1,258 +1,7 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-11-30T10:31:37.113Z",
+  "scrapedAt": "2026-12-01T12:22:23.363Z",
   "films": [
-    {
-      "id": 238,
-      "slug": "all-of-a-sudden",
-      "title": "All of a Sudden",
-      "url": "https://filmhouse.sg/film/238/all-of-a-sudden",
-      "poster": "https://cdn.taposapp.com/poster/600x900/7E2YtV8CD6mZqQmUKkTVsBUwWeQf2BGdoGvPiRl09pI.jpg",
-      "year": null,
-      "runtime": "196mins",
-      "rating": "PG",
-      "genre": "Drama",
-      "directors": [
-        "Ryusuke Hamaguchi"
-      ],
-      "cast": [
-        "Virginie Efira",
-        "Tao Okamoto",
-        "Kyōzō Nagatsuka"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-01",
-          "time": "16:00",
-          "label": "4:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2153",
-          "tags": []
-        },
-        {
-          "date": "2026-12-03",
-          "time": "16:00",
-          "label": "4:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2197",
-          "tags": []
-        },
-        {
-          "date": "2026-12-05",
-          "time": "13:30",
-          "label": "1:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2177",
-          "tags": []
-        },
-        {
-          "date": "2026-12-06",
-          "time": "19:40",
-          "label": "7:40 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2193",
-          "tags": []
-        },
-        {
-          "date": "2026-12-08",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2178",
-          "tags": [
-            "4K"
-          ]
-        },
-        {
-          "date": "2026-12-09",
-          "time": "19:10",
-          "label": "7:10 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2194",
-          "tags": [
-            "4K"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 228,
-      "slug": "castle-in-the-sky",
-      "title": "Castle in the Sky",
-      "url": "https://filmhouse.sg/film/228/castle-in-the-sky",
-      "poster": "https://cdn.taposapp.com/poster/600x900/QZRBZX2l8qnA8VT9hED0TVcjdhRZSUtw7PfFsamiy7w.jpg",
-      "year": "1986",
-      "runtime": "125mins",
-      "rating": "G",
-      "genre": "Animation",
-      "directors": [
-        "Hayao Miyazaki"
-      ],
-      "cast": [
-        "Keiko Yokozawa",
-        "Mayumi Tanaka",
-        "Minori Terada"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-01",
-          "time": "16:30",
-          "label": "4:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2156",
-          "tags": []
-        },
-        {
-          "date": "2026-12-03",
-          "time": "20:30",
-          "label": "8:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/1971",
-          "tags": [
-            "LastChance"
-          ]
-        },
-        {
-          "date": "2026-12-09",
-          "time": "16:30",
-          "label": "4:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2204",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 236,
-      "slug": "wildwood",
-      "title": "Wildwood",
-      "url": "https://filmhouse.sg/film/236/wildwood",
-      "poster": "https://cdn.taposapp.com/poster/600x900/f2RERlbD8YWOWDeLbRlltRHC0DtWohaPf0H4lZw8idc.jpg",
-      "year": "2026",
-      "runtime": "130mins",
-      "rating": "PG13",
-      "genre": "Animation",
-      "directors": [
-        "Travis Knight"
-      ],
-      "cast": [
-        "Peyton Elizabeth Lee",
-        "Jacob Tremblay",
-        "Carey Mulligan"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-01",
-          "time": "17:00",
-          "label": "5:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2157",
-          "tags": [
-            "4K"
-          ]
-        },
-        {
-          "date": "2026-12-04",
-          "time": "16:30",
-          "label": "4:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2199",
-          "tags": [
-            "4K"
-          ]
-        },
-        {
-          "date": "2026-12-05",
-          "time": "17:00",
-          "label": "5:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2192",
-          "tags": [
-            "4K"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 247,
-      "slug": "ah-girl",
-      "title": "Ah Girl",
-      "url": "https://filmhouse.sg/film/247/ah-girl",
-      "poster": "https://cdn.taposapp.com/poster/600x900/6g27gyNEo-e2vxYCuvVn9EFBqGPuQr6Cxh6mC5oN0Po.jpg",
-      "year": "2026",
-      "runtime": "99mins",
-      "rating": "PG13",
-      "genre": "Drama",
-      "directors": [
-        "Ang Geck Geck"
-      ],
-      "cast": [
-        "Xuan Jing Ong",
-        "Sydney Wong",
-        "Carrie Wong"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-01",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2155",
-          "tags": [
-            "Live Q&A"
-          ]
-        },
-        {
-          "date": "2026-12-02",
-          "time": "18:00",
-          "label": "6:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2159",
-          "tags": []
-        },
-        {
-          "date": "2026-12-08",
-          "time": "17:30",
-          "label": "5:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2201",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 233,
-      "slug": "delicatessen-4k-restoration",
-      "title": "Delicatessen (4K Restoration)",
-      "url": "https://filmhouse.sg/film/233/delicatessen-4k-restoration",
-      "poster": "https://cdn.taposapp.com/poster/600x900/CHdIoX2KRrsaay8IHukKzzxs5Uvjv4TYu-ZJHSbo-Fs.jpg",
-      "year": "1991",
-      "runtime": "99mins",
-      "rating": "NC16",
-      "genre": "Drama",
-      "directors": [
-        "Jean-Pierre Jeunet",
-        "Marc Caro"
-      ],
-      "cast": [
-        "Dominique Pinon",
-        "Marie-Laure Dougnac",
-        "Jean-Claude Dreyfus"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-01",
-          "time": "20:00",
-          "label": "8:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/1935",
-          "tags": [
-            "LastChance",
-            "4K"
-          ]
-        }
-      ]
-    },
     {
       "id": 227,
       "slug": "look-back",
@@ -365,6 +114,43 @@
       ]
     },
     {
+      "id": 247,
+      "slug": "ah-girl",
+      "title": "Ah Girl",
+      "url": "https://filmhouse.sg/film/247/ah-girl",
+      "poster": "https://cdn.taposapp.com/poster/600x900/6g27gyNEo-e2vxYCuvVn9EFBqGPuQr6Cxh6mC5oN0Po.jpg",
+      "year": "2026",
+      "runtime": "99mins",
+      "rating": "PG13",
+      "genre": "Drama",
+      "directors": [
+        "Ang Geck Geck"
+      ],
+      "cast": [
+        "Xuan Jing Ong",
+        "Sydney Wong",
+        "Carrie Wong"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-02",
+          "time": "18:00",
+          "label": "6:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2159",
+          "tags": []
+        },
+        {
+          "date": "2026-12-08",
+          "time": "17:30",
+          "label": "5:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2201",
+          "tags": []
+        }
+      ]
+    },
+    {
       "id": 226,
       "slug": "a-touch-of-zen-4k-restoration",
       "title": "A Touch of Zen (4K Restoration)",
@@ -467,6 +253,71 @@
       ]
     },
     {
+      "id": 238,
+      "slug": "all-of-a-sudden",
+      "title": "All of a Sudden",
+      "url": "https://filmhouse.sg/film/238/all-of-a-sudden",
+      "poster": "https://cdn.taposapp.com/poster/600x900/7E2YtV8CD6mZqQmUKkTVsBUwWeQf2BGdoGvPiRl09pI.jpg",
+      "year": null,
+      "runtime": "196mins",
+      "rating": "PG",
+      "genre": "Drama",
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "cast": [
+        "Virginie Efira",
+        "Tao Okamoto",
+        "Kyōzō Nagatsuka"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-03",
+          "time": "16:00",
+          "label": "4:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2197",
+          "tags": []
+        },
+        {
+          "date": "2026-12-05",
+          "time": "13:30",
+          "label": "1:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2177",
+          "tags": []
+        },
+        {
+          "date": "2026-12-06",
+          "time": "19:40",
+          "label": "7:40 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2193",
+          "tags": []
+        },
+        {
+          "date": "2026-12-08",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2178",
+          "tags": [
+            "4K"
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "time": "19:10",
+          "label": "7:10 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2194",
+          "tags": [
+            "4K"
+          ]
+        }
+      ]
+    },
+    {
       "id": 237,
       "slug": "la-bola-negra",
       "title": "La bola negra",
@@ -559,6 +410,86 @@
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2168",
           "tags": []
+        }
+      ]
+    },
+    {
+      "id": 228,
+      "slug": "castle-in-the-sky",
+      "title": "Castle in the Sky",
+      "url": "https://filmhouse.sg/film/228/castle-in-the-sky",
+      "poster": "https://cdn.taposapp.com/poster/600x900/QZRBZX2l8qnA8VT9hED0TVcjdhRZSUtw7PfFsamiy7w.jpg",
+      "year": "1986",
+      "runtime": "125mins",
+      "rating": "G",
+      "genre": "Animation",
+      "directors": [
+        "Hayao Miyazaki"
+      ],
+      "cast": [
+        "Keiko Yokozawa",
+        "Mayumi Tanaka",
+        "Minori Terada"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-03",
+          "time": "20:30",
+          "label": "8:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/1971",
+          "tags": [
+            "LastChance"
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "time": "16:30",
+          "label": "4:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2204",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": 236,
+      "slug": "wildwood",
+      "title": "Wildwood",
+      "url": "https://filmhouse.sg/film/236/wildwood",
+      "poster": "https://cdn.taposapp.com/poster/600x900/f2RERlbD8YWOWDeLbRlltRHC0DtWohaPf0H4lZw8idc.jpg",
+      "year": "2026",
+      "runtime": "130mins",
+      "rating": "PG13",
+      "genre": "Animation",
+      "directors": [
+        "Travis Knight"
+      ],
+      "cast": [
+        "Peyton Elizabeth Lee",
+        "Jacob Tremblay",
+        "Carey Mulligan"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-04",
+          "time": "16:30",
+          "label": "4:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2199",
+          "tags": [
+            "4K"
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "time": "17:00",
+          "label": "5:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2192",
+          "tags": [
+            "4K"
+          ]
         }
       ]
     },
