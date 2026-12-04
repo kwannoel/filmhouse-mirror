@@ -1,154 +1,7 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-12-04T08:23:03.933Z",
+  "scrapedAt": "2026-12-04T17:22:42.151Z",
   "films": [
-    {
-      "id": 236,
-      "slug": "wildwood",
-      "title": "Wildwood",
-      "url": "https://filmhouse.sg/film/236/wildwood",
-      "poster": "https://cdn.taposapp.com/poster/600x900/f2RERlbD8YWOWDeLbRlltRHC0DtWohaPf0H4lZw8idc.jpg",
-      "year": "2026",
-      "runtime": "130mins",
-      "rating": "PG13",
-      "genre": "Animation",
-      "directors": [
-        "Travis Knight"
-      ],
-      "cast": [
-        "Peyton Elizabeth Lee",
-        "Jacob Tremblay",
-        "Carey Mulligan"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-04",
-          "time": "16:30",
-          "label": "4:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2199",
-          "tags": [
-            "4K"
-          ]
-        },
-        {
-          "date": "2026-12-05",
-          "time": "17:00",
-          "label": "5:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2192",
-          "tags": [
-            "4K"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 270,
-      "slug": "i-play-rocky",
-      "title": "I Play Rocky",
-      "url": "https://filmhouse.sg/film/270/i-play-rocky",
-      "poster": "https://cdn.taposapp.com/poster/600x900/0nGh_JglGJR7pkriT1tHKrdKyj5AS437O1hMXUwtaIY.jpg",
-      "year": "2026",
-      "runtime": "128mins",
-      "rating": "NC16",
-      "genre": "Drama",
-      "directors": [
-        "Peter Farrelly"
-      ],
-      "cast": [
-        "Anthony Ippolito",
-        "AnnaSophia Robb",
-        "P.J. Byrne"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-04",
-          "time": "17:00",
-          "label": "5:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2165",
-          "tags": []
-        },
-        {
-          "date": "2026-12-08",
-          "time": "20:00",
-          "label": "8:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2167",
-          "tags": []
-        },
-        {
-          "date": "2026-12-09",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2168",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 221,
-      "slug": "the-violinist-an-exclusive-tedxsingapore-community-screening-qa",
-      "title": "The Violinist: An Exclusive TEDxSingapore Community Screening + Q&A",
-      "url": "https://filmhouse.sg/film/221/the-violinist-an-exclusive-tedxsingapore-community-screening-qa",
-      "poster": "https://cdn.taposapp.com/poster/600x900/LPtED4tqy1WkWqHi6VuOBkK4plkjjzFAHUt4AIWUGzE.jpg",
-      "year": null,
-      "runtime": "114mins",
-      "rating": "PG",
-      "genre": "Animation",
-      "directors": [
-        "Ervin Han",
-        "Raúl García"
-      ],
-      "cast": [
-        "Tan Kheng Hua",
-        "Kazuya Tanabe",
-        "Adrian Pang"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-04",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2037",
-          "tags": [
-            "Live Q&A"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 248,
-      "slug": "rocky-50th-anniversary",
-      "title": "Rocky (50th Anniversary)",
-      "url": "https://filmhouse.sg/film/248/rocky-50th-anniversary",
-      "poster": "https://cdn.taposapp.com/poster/600x900/Cs1yCXI4qoAfPw9BnwLaLz-OJWocEi4WrAM5YXufpaQ.jpg",
-      "year": "1976",
-      "runtime": "120mins",
-      "rating": "PG",
-      "genre": "Drama",
-      "directors": [
-        "John G. Avildsen"
-      ],
-      "cast": [
-        "Sylvester Stallone",
-        "Talia Shire",
-        "Burt Young"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-04",
-          "time": "20:00",
-          "label": "8:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2180",
-          "tags": []
-        }
-      ]
-    },
     {
       "id": 238,
       "slug": "all-of-a-sudden",
@@ -280,6 +133,37 @@
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2042",
           "tags": []
+        }
+      ]
+    },
+    {
+      "id": 236,
+      "slug": "wildwood",
+      "title": "Wildwood",
+      "url": "https://filmhouse.sg/film/236/wildwood",
+      "poster": "https://cdn.taposapp.com/poster/600x900/f2RERlbD8YWOWDeLbRlltRHC0DtWohaPf0H4lZw8idc.jpg",
+      "year": "2026",
+      "runtime": "130mins",
+      "rating": "PG13",
+      "genre": "Animation",
+      "directors": [
+        "Travis Knight"
+      ],
+      "cast": [
+        "Peyton Elizabeth Lee",
+        "Jacob Tremblay",
+        "Carey Mulligan"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-05",
+          "time": "17:00",
+          "label": "5:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2192",
+          "tags": [
+            "4K"
+          ]
         }
       ]
     },
@@ -624,6 +508,43 @@
           "label": "5:30 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2201",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": 270,
+      "slug": "i-play-rocky",
+      "title": "I Play Rocky",
+      "url": "https://filmhouse.sg/film/270/i-play-rocky",
+      "poster": "https://cdn.taposapp.com/poster/600x900/0nGh_JglGJR7pkriT1tHKrdKyj5AS437O1hMXUwtaIY.jpg",
+      "year": "2026",
+      "runtime": "128mins",
+      "rating": "NC16",
+      "genre": "Drama",
+      "directors": [
+        "Peter Farrelly"
+      ],
+      "cast": [
+        "Anthony Ippolito",
+        "AnnaSophia Robb",
+        "P.J. Byrne"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-08",
+          "time": "20:00",
+          "label": "8:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2167",
+          "tags": []
+        },
+        {
+          "date": "2026-12-09",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2168",
           "tags": []
         }
       ]
