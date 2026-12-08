@@ -1,6 +1,6 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-12-06T21:22:42.320Z",
+  "scrapedAt": "2026-12-08T02:31:22.677Z",
   "films": [
     {
       "id": 220,
@@ -297,22 +297,22 @@
       ]
     },
     {
-      "id": 241,
-      "slug": "children-of-men-20th-anniversary",
-      "title": "Children of Men (20th Anniversary)",
-      "url": "https://filmhouse.sg/film/241/children-of-men-20th-anniversary",
-      "poster": "https://cdn.taposapp.com/poster/600x900/uh7b_32LIPTz3qHuVHjoH3I1NeyyRoG3XRE8ttuCaXc.jpg",
-      "year": "2006",
-      "runtime": "109mins",
-      "rating": "NC16",
+      "id": 227,
+      "slug": "look-back",
+      "title": "Look Back",
+      "url": "https://filmhouse.sg/film/227/look-back",
+      "poster": "https://cdn.taposapp.com/poster/600x900/YejRB0CCIF89tsPfjS4Z3ei643tMVpgm8Bhd-yNspCA.jpg",
+      "year": "2026",
+      "runtime": "100mins",
+      "rating": "PG",
       "genre": "Drama",
       "directors": [
-        "Alfonso Cuarón"
+        "Hirokazu Kore-eda"
       ],
       "cast": [
-        "Clive Owen",
-        "Clare-Hope Ashitey",
-        "Chiwetel Ejiofor"
+        "Natsuki Deguchi",
+        "Aju Makita",
+        "Fuuri Nanase"
       ],
       "showings": [
         {
@@ -320,8 +320,26 @@
           "time": "20:30",
           "label": "8:30 pm",
           "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2195",
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2232",
           "tags": []
+        },
+        {
+          "date": "2026-12-10",
+          "time": "16:30",
+          "label": "4:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2210",
+          "tags": []
+        },
+        {
+          "date": "2026-12-13",
+          "time": "13:00",
+          "label": "1:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2231",
+          "tags": [
+            "4K"
+          ]
         }
       ]
     },
@@ -361,45 +379,6 @@
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2225",
           "tags": []
-        }
-      ]
-    },
-    {
-      "id": 227,
-      "slug": "look-back",
-      "title": "Look Back",
-      "url": "https://filmhouse.sg/film/227/look-back",
-      "poster": "https://cdn.taposapp.com/poster/600x900/YejRB0CCIF89tsPfjS4Z3ei643tMVpgm8Bhd-yNspCA.jpg",
-      "year": "2026",
-      "runtime": "100mins",
-      "rating": "PG",
-      "genre": "Drama",
-      "directors": [
-        "Hirokazu Kore-eda"
-      ],
-      "cast": [
-        "Natsuki Deguchi",
-        "Aju Makita",
-        "Fuuri Nanase"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-10",
-          "time": "16:30",
-          "label": "4:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2210",
-          "tags": []
-        },
-        {
-          "date": "2026-12-13",
-          "time": "13:00",
-          "label": "1:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2231",
-          "tags": [
-            "4K"
-          ]
         }
       ]
     },
