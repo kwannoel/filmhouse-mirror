@@ -1,117 +1,7 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-12-09T11:56:19.579Z",
+  "scrapedAt": "2026-12-10T17:58:47.234Z",
   "films": [
-    {
-      "id": 247,
-      "slug": "ah-girl",
-      "title": "Ah Girl",
-      "url": "https://filmhouse.sg/film/247/ah-girl",
-      "poster": "https://cdn.taposapp.com/poster/600x900/6g27gyNEo-e2vxYCuvVn9EFBqGPuQr6Cxh6mC5oN0Po.jpg",
-      "year": "2026",
-      "runtime": "99mins",
-      "rating": "PG13",
-      "genre": "Drama",
-      "directors": [
-        "Ang Geck Geck"
-      ],
-      "cast": [
-        "Xuan Jing Ong",
-        "Sydney Wong",
-        "Carrie Wong"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-10",
-          "time": "16:00",
-          "label": "4:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2211",
-          "tags": []
-        },
-        {
-          "date": "2026-12-12",
-          "time": "20:00",
-          "label": "8:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2217",
-          "tags": []
-        },
-        {
-          "date": "2026-12-13",
-          "time": "20:30",
-          "label": "8:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2227",
-          "tags": []
-        },
-        {
-          "date": "2026-12-16",
-          "time": "20:30",
-          "label": "8:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2236",
-          "tags": []
-        },
-        {
-          "date": "2026-12-22",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2240",
-          "tags": [
-            "Live Q&A"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 227,
-      "slug": "look-back",
-      "title": "Look Back",
-      "url": "https://filmhouse.sg/film/227/look-back",
-      "poster": "https://cdn.taposapp.com/poster/600x900/YejRB0CCIF89tsPfjS4Z3ei643tMVpgm8Bhd-yNspCA.jpg",
-      "year": "2026",
-      "runtime": "100mins",
-      "rating": "PG",
-      "genre": "Drama",
-      "directors": [
-        "Hirokazu Kore-eda"
-      ],
-      "cast": [
-        "Natsuki Deguchi",
-        "Aju Makita",
-        "Fuuri Nanase"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-10",
-          "time": "16:30",
-          "label": "4:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2210",
-          "tags": []
-        },
-        {
-          "date": "2026-12-13",
-          "time": "13:00",
-          "label": "1:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2231",
-          "tags": [
-            "4K"
-          ]
-        },
-        {
-          "date": "2026-12-16",
-          "time": "17:00",
-          "label": "5:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2235",
-          "tags": []
-        }
-      ]
-    },
     {
       "id": 270,
       "slug": "i-play-rocky",
@@ -132,188 +22,11 @@
       ],
       "showings": [
         {
-          "date": "2026-12-10",
-          "time": "17:00",
-          "label": "5:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2209",
-          "tags": []
-        },
-        {
           "date": "2026-12-11",
           "time": "16:30",
           "label": "4:30 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2212",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 238,
-      "slug": "all-of-a-sudden",
-      "title": "All of a Sudden",
-      "url": "https://filmhouse.sg/film/238/all-of-a-sudden",
-      "poster": "https://cdn.taposapp.com/poster/600x900/7E2YtV8CD6mZqQmUKkTVsBUwWeQf2BGdoGvPiRl09pI.jpg",
-      "year": null,
-      "runtime": "196mins",
-      "rating": "PG",
-      "genre": "Drama",
-      "directors": [
-        "Ryusuke Hamaguchi"
-      ],
-      "cast": [
-        "Virginie Efira",
-        "Tao Okamoto",
-        "Kyōzō Nagatsuka"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-10",
-          "time": "19:10",
-          "label": "7:10 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2206",
-          "tags": []
-        },
-        {
-          "date": "2026-12-11",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2213",
-          "tags": []
-        },
-        {
-          "date": "2026-12-12",
-          "time": "19:40",
-          "label": "7:40 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2219",
-          "tags": []
-        },
-        {
-          "date": "2026-12-13",
-          "time": "19:20",
-          "label": "7:20 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2220",
-          "tags": [
-            "4K"
-          ]
-        },
-        {
-          "date": "2026-12-15",
-          "time": "19:15",
-          "label": "7:15 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2221",
-          "tags": [
-            "4K"
-          ]
-        },
-        {
-          "date": "2026-12-16",
-          "time": "16:00",
-          "label": "4:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2222",
-          "tags": [
-            "4K"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 254,
-      "slug": "paprika",
-      "title": "Paprika",
-      "url": "https://filmhouse.sg/film/254/paprika",
-      "poster": "https://cdn.taposapp.com/poster/600x900/kQmsEYLLgcJMbDif2Mv5EuGIRoqLOfa4oqJxnud3_ms.jpg",
-      "year": null,
-      "runtime": "90mins",
-      "rating": "NC16",
-      "genre": "Animation",
-      "directors": [
-        "Satoshi Kon"
-      ],
-      "cast": [
-        "Megumi Hayashibara",
-        "Tohru Emori",
-        "Katsunosuke Hori"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-10",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2040",
-          "tags": [
-            "4K"
-          ]
-        },
-        {
-          "date": "2026-12-12",
-          "time": "20:30",
-          "label": "8:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2041",
-          "tags": [
-            "4K"
-          ]
-        },
-        {
-          "date": "2026-12-16",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2042",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 249,
-      "slug": "pom-poko",
-      "title": "Pom Poko",
-      "url": "https://filmhouse.sg/film/249/pom-poko",
-      "poster": "https://cdn.taposapp.com/poster/600x900/Jv7rBSWQxRSrhzTubIBOECFkZA4VnNblb4X3Yy-Nqfg.jpg",
-      "year": null,
-      "runtime": "119mins",
-      "rating": "PG",
-      "genre": "Animation",
-      "directors": [
-        "Isao Takahata"
-      ],
-      "cast": [
-        "Makoto Nonomura",
-        "Nijiko Kiyokawa",
-        "Shigeru Izumiya"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-10",
-          "time": "20:00",
-          "label": "8:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2102",
-          "tags": []
-        },
-        {
-          "date": "2026-12-12",
-          "time": "14:30",
-          "label": "2:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2103",
-          "tags": []
-        },
-        {
-          "date": "2026-12-19",
-          "time": "13:30",
-          "label": "1:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2104",
           "tags": []
         }
       ]
@@ -392,6 +105,73 @@
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2228",
           "tags": []
+        }
+      ]
+    },
+    {
+      "id": 238,
+      "slug": "all-of-a-sudden",
+      "title": "All of a Sudden",
+      "url": "https://filmhouse.sg/film/238/all-of-a-sudden",
+      "poster": "https://cdn.taposapp.com/poster/600x900/7E2YtV8CD6mZqQmUKkTVsBUwWeQf2BGdoGvPiRl09pI.jpg",
+      "year": null,
+      "runtime": "196mins",
+      "rating": "PG",
+      "genre": "Drama",
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "cast": [
+        "Virginie Efira",
+        "Tao Okamoto",
+        "Kyōzō Nagatsuka"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-11",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2213",
+          "tags": []
+        },
+        {
+          "date": "2026-12-12",
+          "time": "19:40",
+          "label": "7:40 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2219",
+          "tags": []
+        },
+        {
+          "date": "2026-12-13",
+          "time": "19:20",
+          "label": "7:20 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2220",
+          "tags": [
+            "4K"
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "time": "19:15",
+          "label": "7:15 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2221",
+          "tags": [
+            "4K"
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "time": "16:00",
+          "label": "4:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2222",
+          "tags": [
+            "4K"
+          ]
         }
       ]
     },
@@ -548,6 +328,43 @@
       ]
     },
     {
+      "id": 249,
+      "slug": "pom-poko",
+      "title": "Pom Poko",
+      "url": "https://filmhouse.sg/film/249/pom-poko",
+      "poster": "https://cdn.taposapp.com/poster/600x900/Jv7rBSWQxRSrhzTubIBOECFkZA4VnNblb4X3Yy-Nqfg.jpg",
+      "year": null,
+      "runtime": "119mins",
+      "rating": "PG",
+      "genre": "Animation",
+      "directors": [
+        "Isao Takahata"
+      ],
+      "cast": [
+        "Makoto Nonomura",
+        "Nijiko Kiyokawa",
+        "Shigeru Izumiya"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-12",
+          "time": "14:30",
+          "label": "2:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2103",
+          "tags": []
+        },
+        {
+          "date": "2026-12-19",
+          "time": "13:30",
+          "label": "1:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2104",
+          "tags": []
+        }
+      ]
+    },
+    {
       "id": 253,
       "slug": "the-lord-of-the-rings-the-fellowship-of-the-ring",
       "title": "The Lord of the Rings: The Fellowship of the Ring",
@@ -654,6 +471,139 @@
           "label": "5:30 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2216",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": 247,
+      "slug": "ah-girl",
+      "title": "Ah Girl",
+      "url": "https://filmhouse.sg/film/247/ah-girl",
+      "poster": "https://cdn.taposapp.com/poster/600x900/6g27gyNEo-e2vxYCuvVn9EFBqGPuQr6Cxh6mC5oN0Po.jpg",
+      "year": "2026",
+      "runtime": "99mins",
+      "rating": "PG13",
+      "genre": "Drama",
+      "directors": [
+        "Ang Geck Geck"
+      ],
+      "cast": [
+        "Xuan Jing Ong",
+        "Sydney Wong",
+        "Carrie Wong"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-12",
+          "time": "20:00",
+          "label": "8:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2217",
+          "tags": []
+        },
+        {
+          "date": "2026-12-13",
+          "time": "20:30",
+          "label": "8:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2227",
+          "tags": []
+        },
+        {
+          "date": "2026-12-16",
+          "time": "20:30",
+          "label": "8:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2236",
+          "tags": []
+        },
+        {
+          "date": "2026-12-22",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2240",
+          "tags": [
+            "Live Q&A"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 254,
+      "slug": "paprika",
+      "title": "Paprika",
+      "url": "https://filmhouse.sg/film/254/paprika",
+      "poster": "https://cdn.taposapp.com/poster/600x900/kQmsEYLLgcJMbDif2Mv5EuGIRoqLOfa4oqJxnud3_ms.jpg",
+      "year": null,
+      "runtime": "90mins",
+      "rating": "NC16",
+      "genre": "Animation",
+      "directors": [
+        "Satoshi Kon"
+      ],
+      "cast": [
+        "Megumi Hayashibara",
+        "Tohru Emori",
+        "Katsunosuke Hori"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-12",
+          "time": "20:30",
+          "label": "8:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2041",
+          "tags": [
+            "4K"
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2042",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": 227,
+      "slug": "look-back",
+      "title": "Look Back",
+      "url": "https://filmhouse.sg/film/227/look-back",
+      "poster": "https://cdn.taposapp.com/poster/600x900/YejRB0CCIF89tsPfjS4Z3ei643tMVpgm8Bhd-yNspCA.jpg",
+      "year": "2026",
+      "runtime": "100mins",
+      "rating": "PG",
+      "genre": "Drama",
+      "directors": [
+        "Hirokazu Kore-eda"
+      ],
+      "cast": [
+        "Natsuki Deguchi",
+        "Aju Makita",
+        "Fuuri Nanase"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-13",
+          "time": "13:00",
+          "label": "1:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2231",
+          "tags": [
+            "4K"
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "time": "17:00",
+          "label": "5:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2235",
           "tags": []
         }
       ]
@@ -1215,6 +1165,37 @@
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2073",
           "tags": []
+        }
+      ]
+    },
+    {
+      "id": 241,
+      "slug": "children-of-men-20th-anniversary",
+      "title": "Children of Men (20th Anniversary)",
+      "url": "https://filmhouse.sg/film/241/children-of-men-20th-anniversary",
+      "poster": "https://cdn.taposapp.com/poster/600x900/uh7b_32LIPTz3qHuVHjoH3I1NeyyRoG3XRE8ttuCaXc.jpg",
+      "year": "2006",
+      "runtime": "109mins",
+      "rating": "NC16",
+      "genre": "Drama",
+      "directors": [
+        "Alfonso Cuarón"
+      ],
+      "cast": [
+        "Clive Owen",
+        "Clare-Hope Ashitey",
+        "Chiwetel Ejiofor"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-19",
+          "time": "20:30",
+          "label": "8:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2241",
+          "tags": [
+            "LastChance"
+          ]
         }
       ]
     },
