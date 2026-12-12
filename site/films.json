@@ -1,186 +1,7 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-12-11T09:08:20.201Z",
+  "scrapedAt": "2026-12-12T02:37:11.346Z",
   "films": [
-    {
-      "id": 195,
-      "slug": "the-violinist",
-      "title": "The Violinist",
-      "url": "https://filmhouse.sg/film/195/the-violinist",
-      "poster": "https://cdn.taposapp.com/poster/600x900/hizkErfZRQpX5NXDgNGg2AHiHLBEjN_oVmG8oxoUKWU.jpg",
-      "year": "2026",
-      "runtime": "114mins",
-      "rating": "PG",
-      "genre": "Animation",
-      "directors": [
-        "Ervin Han",
-        "Raúl García"
-      ],
-      "cast": [
-        "Tan Kheng Hua",
-        "Kazuya Tanabe",
-        "Adrian Pang"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-11",
-          "time": "17:30",
-          "label": "5:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2215",
-          "tags": []
-        },
-        {
-          "date": "2026-12-15",
-          "time": "17:00",
-          "label": "5:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2228",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 238,
-      "slug": "all-of-a-sudden",
-      "title": "All of a Sudden",
-      "url": "https://filmhouse.sg/film/238/all-of-a-sudden",
-      "poster": "https://cdn.taposapp.com/poster/600x900/7E2YtV8CD6mZqQmUKkTVsBUwWeQf2BGdoGvPiRl09pI.jpg",
-      "year": null,
-      "runtime": "196mins",
-      "rating": "PG",
-      "genre": "Drama",
-      "directors": [
-        "Ryusuke Hamaguchi"
-      ],
-      "cast": [
-        "Virginie Efira",
-        "Tao Okamoto",
-        "Kyōzō Nagatsuka"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-11",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2213",
-          "tags": []
-        },
-        {
-          "date": "2026-12-12",
-          "time": "19:40",
-          "label": "7:40 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2219",
-          "tags": []
-        },
-        {
-          "date": "2026-12-13",
-          "time": "19:20",
-          "label": "7:20 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2220",
-          "tags": [
-            "4K"
-          ]
-        },
-        {
-          "date": "2026-12-15",
-          "time": "19:15",
-          "label": "7:15 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2221",
-          "tags": [
-            "4K"
-          ]
-        },
-        {
-          "date": "2026-12-16",
-          "time": "16:00",
-          "label": "4:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2222",
-          "tags": [
-            "4K"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 255,
-      "slug": "merry-christmas-mr-lawrence",
-      "title": "Merry Christmas, Mr. Lawrence",
-      "url": "https://filmhouse.sg/film/255/merry-christmas-mr-lawrence",
-      "poster": "https://cdn.taposapp.com/poster/600x900/LDgEZcecRVfNZI67FqZtCSKVPADlEsertBip6p2l2DY.jpg",
-      "year": null,
-      "runtime": "124mins",
-      "rating": "PG13",
-      "genre": "Drama",
-      "directors": [
-        "Nagisa Ōshima"
-      ],
-      "cast": [
-        "David Bowie",
-        "Tom Conti",
-        "Ryuichi Sakamoto"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-11",
-          "time": "20:00",
-          "label": "8:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2087",
-          "tags": []
-        },
-        {
-          "date": "2026-12-19",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2088",
-          "tags": []
-        },
-        {
-          "date": "2026-12-25",
-          "time": "14:30",
-          "label": "2:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2089",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 85,
-      "slug": "la-la-land-10th-anniversary",
-      "title": "La La Land (10th Anniversary)",
-      "url": "https://filmhouse.sg/film/85/la-la-land-10th-anniversary",
-      "poster": "https://cdn.taposapp.com/poster/600x900/8KqeC357tt7n1t_tLUjlUQy_-E-Q-iR2l0eGfpeIeeQ.jpg",
-      "year": "2016",
-      "runtime": "129mins",
-      "rating": "PG13",
-      "genre": "Musical",
-      "directors": [
-        "Damien Chazelle"
-      ],
-      "cast": [
-        "Ryan Gosling",
-        "Emma Stone",
-        "John Legend"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-11",
-          "time": "20:30",
-          "label": "8:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2208",
-          "tags": []
-        }
-      ]
-    },
     {
       "id": 258,
       "slug": "little-women",
@@ -404,6 +225,65 @@
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2216",
           "tags": []
+        }
+      ]
+    },
+    {
+      "id": 238,
+      "slug": "all-of-a-sudden",
+      "title": "All of a Sudden",
+      "url": "https://filmhouse.sg/film/238/all-of-a-sudden",
+      "poster": "https://cdn.taposapp.com/poster/600x900/7E2YtV8CD6mZqQmUKkTVsBUwWeQf2BGdoGvPiRl09pI.jpg",
+      "year": null,
+      "runtime": "196mins",
+      "rating": "PG",
+      "genre": "Drama",
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "cast": [
+        "Virginie Efira",
+        "Tao Okamoto",
+        "Kyōzō Nagatsuka"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-12",
+          "time": "19:40",
+          "label": "7:40 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2219",
+          "tags": []
+        },
+        {
+          "date": "2026-12-13",
+          "time": "19:20",
+          "label": "7:20 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2220",
+          "tags": [
+            "4K"
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "time": "19:15",
+          "label": "7:15 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2221",
+          "tags": [
+            "4K"
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "time": "16:00",
+          "label": "4:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2222",
+          "tags": [
+            "4K"
+          ]
         }
       ]
     },
@@ -763,6 +643,36 @@
       ]
     },
     {
+      "id": 195,
+      "slug": "the-violinist",
+      "title": "The Violinist",
+      "url": "https://filmhouse.sg/film/195/the-violinist",
+      "poster": "https://cdn.taposapp.com/poster/600x900/hizkErfZRQpX5NXDgNGg2AHiHLBEjN_oVmG8oxoUKWU.jpg",
+      "year": "2026",
+      "runtime": "114mins",
+      "rating": "PG",
+      "genre": "Animation",
+      "directors": [
+        "Ervin Han",
+        "Raúl García"
+      ],
+      "cast": [
+        "Tan Kheng Hua",
+        "Kazuya Tanabe",
+        "Adrian Pang"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-15",
+          "time": "17:00",
+          "label": "5:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2228",
+          "tags": []
+        }
+      ]
+    },
+    {
       "id": 217,
       "slug": "kokuho",
       "title": "Kokuho",
@@ -1089,6 +999,43 @@
           "tags": [
             "4K"
           ]
+        }
+      ]
+    },
+    {
+      "id": 255,
+      "slug": "merry-christmas-mr-lawrence",
+      "title": "Merry Christmas, Mr. Lawrence",
+      "url": "https://filmhouse.sg/film/255/merry-christmas-mr-lawrence",
+      "poster": "https://cdn.taposapp.com/poster/600x900/LDgEZcecRVfNZI67FqZtCSKVPADlEsertBip6p2l2DY.jpg",
+      "year": null,
+      "runtime": "124mins",
+      "rating": "PG13",
+      "genre": "Drama",
+      "directors": [
+        "Nagisa Ōshima"
+      ],
+      "cast": [
+        "David Bowie",
+        "Tom Conti",
+        "Ryuichi Sakamoto"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-19",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2088",
+          "tags": []
+        },
+        {
+          "date": "2026-12-25",
+          "time": "14:30",
+          "label": "2:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2089",
+          "tags": []
         }
       ]
     },
