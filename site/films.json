@@ -1,58 +1,7 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-12-13T06:57:34.779Z",
+  "scrapedAt": "2026-12-13T22:45:47.283Z",
   "films": [
-    {
-      "id": 268,
-      "slug": "the-lord-of-the-rings-the-two-towers",
-      "title": "The Lord of the Rings: The Two Towers",
-      "url": "https://filmhouse.sg/film/268/the-lord-of-the-rings-the-two-towers",
-      "poster": "https://cdn.taposapp.com/poster/600x900/V6cUrjeytVRjenu5Yx4tPHKLNuHmnbrSGWQV7CQccMI.jpg",
-      "year": null,
-      "runtime": "179mins",
-      "rating": "PG",
-      "genre": "Action/Adventure",
-      "directors": [
-        "Peter Jackson"
-      ],
-      "cast": [
-        "Elijah Wood",
-        "Ian McKellen",
-        "Viggo Mortensen"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-13",
-          "time": "15:30",
-          "label": "3:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2128",
-          "tags": [
-            "4K"
-          ]
-        },
-        {
-          "date": "2026-12-23",
-          "time": "19:00",
-          "label": "7:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2129",
-          "tags": [
-            "4K"
-          ]
-        },
-        {
-          "date": "2026-12-26",
-          "time": "15:40",
-          "label": "3:40 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2130",
-          "tags": [
-            "4K"
-          ]
-        }
-      ]
-    },
     {
       "id": 220,
       "slug": "fjord",
@@ -72,14 +21,6 @@
         "Lisa Carlehed"
       ],
       "showings": [
-        {
-          "date": "2026-12-13",
-          "time": "16:30",
-          "label": "4:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2223",
-          "tags": []
-        },
         {
           "date": "2026-12-15",
           "time": "16:00",
@@ -109,30 +50,104 @@
       ]
     },
     {
-      "id": 240,
-      "slug": "all-we-imagine-as-light",
-      "title": "All We Imagine as Light",
-      "url": "https://filmhouse.sg/film/240/all-we-imagine-as-light",
-      "poster": "https://cdn.taposapp.com/poster/600x900/eOEAg3vMmuC_CWhxo8aaS37zxWDPrnV0BD66-a420Jo.jpg",
-      "year": null,
-      "runtime": "118mins",
-      "rating": "M18",
-      "genre": "Drama",
+      "id": 223,
+      "slug": "the-house-on-the-moon",
+      "title": "The House on the Moon",
+      "url": "https://filmhouse.sg/film/223/the-house-on-the-moon",
+      "poster": "https://cdn.taposapp.com/poster/600x900/RKoSUfT5BljQXG5Gd8PBUDPqo5RgVU8OfO1oDvd1jHk.jpg",
+      "year": "2026",
+      "runtime": "104mins",
+      "rating": "NC16",
+      "genre": "Action/Adventure",
       "directors": [
-        "Payal Kapadia"
+        "Nelson Yeo"
       ],
       "cast": [
-        "Kani Kusruti",
-        "Divya Prabha",
-        "Chhaya Kadam"
+        "Lim Shi-An",
+        "Dominick Rustam-Chartrand",
+        "Akira Huang"
       ],
       "showings": [
         {
-          "date": "2026-12-13",
+          "date": "2026-12-15",
+          "time": "16:30",
+          "label": "4:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2233",
+          "tags": []
+        },
+        {
+          "date": "2026-12-18",
+          "time": "16:30",
+          "label": "4:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2251",
+          "tags": []
+        },
+        {
+          "date": "2026-12-22",
           "time": "17:30",
           "label": "5:30 pm",
           "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2226",
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2259",
+          "tags": [
+            "4K"
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "time": "16:30",
+          "label": "4:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2260",
+          "tags": [
+            "4K"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 195,
+      "slug": "the-violinist",
+      "title": "The Violinist",
+      "url": "https://filmhouse.sg/film/195/the-violinist",
+      "poster": "https://cdn.taposapp.com/poster/600x900/hizkErfZRQpX5NXDgNGg2AHiHLBEjN_oVmG8oxoUKWU.jpg",
+      "year": "2026",
+      "runtime": "114mins",
+      "rating": "PG",
+      "genre": "Animation",
+      "directors": [
+        "Ervin Han",
+        "Raúl García"
+      ],
+      "cast": [
+        "Tan Kheng Hua",
+        "Kazuya Tanabe",
+        "Adrian Pang"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-15",
+          "time": "17:00",
+          "label": "5:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2228",
+          "tags": []
+        },
+        {
+          "date": "2026-12-17",
+          "time": "16:45",
+          "label": "4:45 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2246",
+          "tags": []
+        },
+        {
+          "date": "2026-12-20",
+          "time": "20:00",
+          "label": "8:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2255",
           "tags": []
         }
       ]
@@ -156,16 +171,6 @@
         "Kyōzō Nagatsuka"
       ],
       "showings": [
-        {
-          "date": "2026-12-13",
-          "time": "19:20",
-          "label": "7:20 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2220",
-          "tags": [
-            "4K"
-          ]
-        },
         {
           "date": "2026-12-15",
           "time": "19:15",
@@ -216,172 +221,6 @@
           "label": "4:00 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2261",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 223,
-      "slug": "the-house-on-the-moon",
-      "title": "The House on the Moon",
-      "url": "https://filmhouse.sg/film/223/the-house-on-the-moon",
-      "poster": "https://cdn.taposapp.com/poster/600x900/RKoSUfT5BljQXG5Gd8PBUDPqo5RgVU8OfO1oDvd1jHk.jpg",
-      "year": "2026",
-      "runtime": "104mins",
-      "rating": "NC16",
-      "genre": "Action/Adventure",
-      "directors": [
-        "Nelson Yeo"
-      ],
-      "cast": [
-        "Lim Shi-An",
-        "Dominick Rustam-Chartrand",
-        "Akira Huang"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-13",
-          "time": "20:00",
-          "label": "8:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2224",
-          "tags": []
-        },
-        {
-          "date": "2026-12-15",
-          "time": "16:30",
-          "label": "4:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2233",
-          "tags": []
-        },
-        {
-          "date": "2026-12-18",
-          "time": "16:30",
-          "label": "4:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2251",
-          "tags": []
-        },
-        {
-          "date": "2026-12-22",
-          "time": "17:30",
-          "label": "5:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2259",
-          "tags": [
-            "4K"
-          ]
-        },
-        {
-          "date": "2026-12-23",
-          "time": "16:30",
-          "label": "4:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2260",
-          "tags": [
-            "4K"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 247,
-      "slug": "ah-girl",
-      "title": "Ah Girl",
-      "url": "https://filmhouse.sg/film/247/ah-girl",
-      "poster": "https://cdn.taposapp.com/poster/600x900/6g27gyNEo-e2vxYCuvVn9EFBqGPuQr6Cxh6mC5oN0Po.jpg",
-      "year": "2026",
-      "runtime": "99mins",
-      "rating": "PG13",
-      "genre": "Drama",
-      "directors": [
-        "Ang Geck Geck"
-      ],
-      "cast": [
-        "Xuan Jing Ong",
-        "Sydney Wong",
-        "Carrie Wong"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-13",
-          "time": "20:30",
-          "label": "8:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2227",
-          "tags": []
-        },
-        {
-          "date": "2026-12-16",
-          "time": "20:30",
-          "label": "8:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2236",
-          "tags": []
-        },
-        {
-          "date": "2026-12-17",
-          "time": "17:15",
-          "label": "5:15 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2247",
-          "tags": []
-        },
-        {
-          "date": "2026-12-22",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2240",
-          "tags": [
-            "Live Q&A"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 195,
-      "slug": "the-violinist",
-      "title": "The Violinist",
-      "url": "https://filmhouse.sg/film/195/the-violinist",
-      "poster": "https://cdn.taposapp.com/poster/600x900/hizkErfZRQpX5NXDgNGg2AHiHLBEjN_oVmG8oxoUKWU.jpg",
-      "year": "2026",
-      "runtime": "114mins",
-      "rating": "PG",
-      "genre": "Animation",
-      "directors": [
-        "Ervin Han",
-        "Raúl García"
-      ],
-      "cast": [
-        "Tan Kheng Hua",
-        "Kazuya Tanabe",
-        "Adrian Pang"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-15",
-          "time": "17:00",
-          "label": "5:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2228",
-          "tags": []
-        },
-        {
-          "date": "2026-12-17",
-          "time": "16:45",
-          "label": "4:45 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2246",
-          "tags": []
-        },
-        {
-          "date": "2026-12-20",
-          "time": "20:00",
-          "label": "8:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2255",
           "tags": []
         }
       ]
@@ -643,6 +482,53 @@
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/1984",
           "tags": []
+        }
+      ]
+    },
+    {
+      "id": 247,
+      "slug": "ah-girl",
+      "title": "Ah Girl",
+      "url": "https://filmhouse.sg/film/247/ah-girl",
+      "poster": "https://cdn.taposapp.com/poster/600x900/6g27gyNEo-e2vxYCuvVn9EFBqGPuQr6Cxh6mC5oN0Po.jpg",
+      "year": "2026",
+      "runtime": "99mins",
+      "rating": "PG13",
+      "genre": "Drama",
+      "directors": [
+        "Ang Geck Geck"
+      ],
+      "cast": [
+        "Xuan Jing Ong",
+        "Sydney Wong",
+        "Carrie Wong"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-16",
+          "time": "20:30",
+          "label": "8:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2236",
+          "tags": []
+        },
+        {
+          "date": "2026-12-17",
+          "time": "17:15",
+          "label": "5:15 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2247",
+          "tags": []
+        },
+        {
+          "date": "2026-12-22",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2240",
+          "tags": [
+            "Live Q&A"
+          ]
         }
       ]
     },
@@ -1218,6 +1104,47 @@
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2171",
           "tags": []
+        }
+      ]
+    },
+    {
+      "id": 268,
+      "slug": "the-lord-of-the-rings-the-two-towers",
+      "title": "The Lord of the Rings: The Two Towers",
+      "url": "https://filmhouse.sg/film/268/the-lord-of-the-rings-the-two-towers",
+      "poster": "https://cdn.taposapp.com/poster/600x900/V6cUrjeytVRjenu5Yx4tPHKLNuHmnbrSGWQV7CQccMI.jpg",
+      "year": null,
+      "runtime": "179mins",
+      "rating": "PG",
+      "genre": "Action/Adventure",
+      "directors": [
+        "Peter Jackson"
+      ],
+      "cast": [
+        "Elijah Wood",
+        "Ian McKellen",
+        "Viggo Mortensen"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-23",
+          "time": "19:00",
+          "label": "7:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2129",
+          "tags": [
+            "4K"
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "time": "15:40",
+          "label": "3:40 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2130",
+          "tags": [
+            "4K"
+          ]
         }
       ]
     },
