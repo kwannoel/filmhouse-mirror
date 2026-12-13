@@ -1,148 +1,7 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-12-12T17:20:26.477Z",
+  "scrapedAt": "2026-12-13T06:57:34.779Z",
   "films": [
-    {
-      "id": 227,
-      "slug": "look-back",
-      "title": "Look Back",
-      "url": "https://filmhouse.sg/film/227/look-back",
-      "poster": "https://cdn.taposapp.com/poster/600x900/YejRB0CCIF89tsPfjS4Z3ei643tMVpgm8Bhd-yNspCA.jpg",
-      "year": "2026",
-      "runtime": "100mins",
-      "rating": "PG",
-      "genre": "Drama",
-      "directors": [
-        "Hirokazu Kore-eda"
-      ],
-      "cast": [
-        "Natsuki Deguchi",
-        "Aju Makita",
-        "Fuuri Nanase"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-13",
-          "time": "13:00",
-          "label": "1:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2231",
-          "tags": [
-            "4K"
-          ]
-        },
-        {
-          "date": "2026-12-16",
-          "time": "17:00",
-          "label": "5:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2235",
-          "tags": []
-        },
-        {
-          "date": "2026-12-17",
-          "time": "16:15",
-          "label": "4:15 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2248",
-          "tags": [
-            "4K"
-          ]
-        },
-        {
-          "date": "2026-12-18",
-          "time": "16:10",
-          "label": "4:10 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2249",
-          "tags": [
-            "4K"
-          ]
-        },
-        {
-          "date": "2026-12-22",
-          "time": "16:30",
-          "label": "4:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2258",
-          "tags": []
-        },
-        {
-          "date": "2026-12-23",
-          "time": "17:00",
-          "label": "5:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2262",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 272,
-      "slug": "wheel-of-fortune-and-fantasy",
-      "title": "Wheel of Fortune and Fantasy",
-      "url": "https://filmhouse.sg/film/272/wheel-of-fortune-and-fantasy",
-      "poster": "https://cdn.taposapp.com/poster/600x900/6XcFaznM9GNKBKHmTCSiIkztT7PbEQHDKmm89M8TjTw.jpg",
-      "year": null,
-      "runtime": "121mins",
-      "rating": "M18",
-      "genre": "Drama",
-      "directors": [
-        "Ryusuke Hamaguchi"
-      ],
-      "cast": [
-        "Kotone Furukawa",
-        "Ayumu Nakajima",
-        "Hyunri"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-13",
-          "time": "13:30",
-          "label": "1:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2172",
-          "tags": []
-        },
-        {
-          "date": "2026-12-25",
-          "time": "16:30",
-          "label": "4:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2173",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 228,
-      "slug": "castle-in-the-sky",
-      "title": "Castle in the Sky",
-      "url": "https://filmhouse.sg/film/228/castle-in-the-sky",
-      "poster": "https://cdn.taposapp.com/poster/600x900/QZRBZX2l8qnA8VT9hED0TVcjdhRZSUtw7PfFsamiy7w.jpg",
-      "year": "1986",
-      "runtime": "125mins",
-      "rating": "G",
-      "genre": "Animation",
-      "directors": [
-        "Hayao Miyazaki"
-      ],
-      "cast": [
-        "Keiko Yokozawa",
-        "Mayumi Tanaka",
-        "Minori Terada"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-13",
-          "time": "14:30",
-          "label": "2:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2225",
-          "tags": []
-        }
-      ]
-    },
     {
       "id": 268,
       "slug": "the-lord-of-the-rings-the-two-towers",
@@ -642,6 +501,71 @@
           "label": "5:00 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2256",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": 227,
+      "slug": "look-back",
+      "title": "Look Back",
+      "url": "https://filmhouse.sg/film/227/look-back",
+      "poster": "https://cdn.taposapp.com/poster/600x900/YejRB0CCIF89tsPfjS4Z3ei643tMVpgm8Bhd-yNspCA.jpg",
+      "year": "2026",
+      "runtime": "100mins",
+      "rating": "PG",
+      "genre": "Drama",
+      "directors": [
+        "Hirokazu Kore-eda"
+      ],
+      "cast": [
+        "Natsuki Deguchi",
+        "Aju Makita",
+        "Fuuri Nanase"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-16",
+          "time": "17:00",
+          "label": "5:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2235",
+          "tags": []
+        },
+        {
+          "date": "2026-12-17",
+          "time": "16:15",
+          "label": "4:15 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2248",
+          "tags": [
+            "4K"
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "time": "16:10",
+          "label": "4:10 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2249",
+          "tags": [
+            "4K"
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "time": "16:30",
+          "label": "4:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2258",
+          "tags": []
+        },
+        {
+          "date": "2026-12-23",
+          "time": "17:00",
+          "label": "5:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2262",
           "tags": []
         }
       ]
@@ -1341,6 +1265,35 @@
           "tags": [
             "LastChance"
           ]
+        }
+      ]
+    },
+    {
+      "id": 272,
+      "slug": "wheel-of-fortune-and-fantasy",
+      "title": "Wheel of Fortune and Fantasy",
+      "url": "https://filmhouse.sg/film/272/wheel-of-fortune-and-fantasy",
+      "poster": "https://cdn.taposapp.com/poster/600x900/6XcFaznM9GNKBKHmTCSiIkztT7PbEQHDKmm89M8TjTw.jpg",
+      "year": null,
+      "runtime": "121mins",
+      "rating": "M18",
+      "genre": "Drama",
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "cast": [
+        "Kotone Furukawa",
+        "Ayumu Nakajima",
+        "Hyunri"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-25",
+          "time": "16:30",
+          "label": "4:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2173",
+          "tags": []
         }
       ]
     },
