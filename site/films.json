@@ -1,6 +1,6 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-12-13T22:45:47.283Z",
+  "scrapedAt": "2026-12-14T10:17:13.236Z",
   "films": [
     {
       "id": 220,
@@ -295,7 +295,9 @@
           "label": "2:30 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2174",
-          "tags": []
+          "tags": [
+            "LastChance"
+          ]
         }
       ]
     },
@@ -442,6 +444,22 @@
           "label": "2:00 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2244",
+          "tags": []
+        },
+        {
+          "date": "2026-12-25",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2264",
+          "tags": []
+        },
+        {
+          "date": "2026-12-26",
+          "time": "13:30",
+          "label": "1:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2265",
           "tags": []
         }
       ]
@@ -614,6 +632,14 @@
           "label": "7:30 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2122",
+          "tags": []
+        },
+        {
+          "date": "2026-12-26",
+          "time": "16:30",
+          "label": "4:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2266",
           "tags": []
         },
         {
@@ -860,7 +886,9 @@
           "label": "8:00 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2073",
-          "tags": []
+          "tags": [
+            "LastChance"
+          ]
         }
       ]
     },
@@ -1220,7 +1248,9 @@
           "label": "4:30 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2173",
-          "tags": []
+          "tags": [
+            "LastChance"
+          ]
         }
       ]
     },
