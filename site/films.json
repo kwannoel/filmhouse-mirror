@@ -1,6 +1,6 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-12-14T10:17:13.236Z",
+  "scrapedAt": "2026-12-15T07:46:36.475Z",
   "films": [
     {
       "id": 220,
@@ -469,7 +469,7 @@
       "slug": "minotaur",
       "title": "Minotaur",
       "url": "https://filmhouse.sg/film/239/minotaur",
-      "poster": "https://cdn.taposapp.com/poster/600x900/-fpsCBItj1ugevHdkajlQa9MJQKKB_PmZwjbmSXX7Eg.jpg",
+      "poster": "https://cdn.taposapp.com/poster/600x900/GhCVy8Ux9Fi8kxXumtdXyghH_y6xA95r30fWte0DTEY.jpg",
       "year": null,
       "runtime": "143mins",
       "rating": "M18",
