@@ -1,157 +1,7 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-12-15T07:46:36.475Z",
+  "scrapedAt": "2026-12-16T03:14:36.442Z",
   "films": [
-    {
-      "id": 220,
-      "slug": "fjord",
-      "title": "Fjord",
-      "url": "https://filmhouse.sg/film/220/fjord",
-      "poster": "https://cdn.taposapp.com/poster/600x900/z_tZnLzzvZlceIGAaOPw8sHLkLVZ9-97o0JDSJj_L7M.jpg",
-      "year": "2026",
-      "runtime": "146mins",
-      "rating": "NC16",
-      "genre": "Drama",
-      "directors": [
-        "Cristian Mungiu"
-      ],
-      "cast": [
-        "Sebastian Stan",
-        "Renate Reinsve",
-        "Lisa Carlehed"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-15",
-          "time": "16:00",
-          "label": "4:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2229",
-          "tags": [
-            "4K"
-          ]
-        },
-        {
-          "date": "2026-12-17",
-          "time": "20:00",
-          "label": "8:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2245",
-          "tags": []
-        },
-        {
-          "date": "2026-12-22",
-          "time": "20:20",
-          "label": "8:20 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2257",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 223,
-      "slug": "the-house-on-the-moon",
-      "title": "The House on the Moon",
-      "url": "https://filmhouse.sg/film/223/the-house-on-the-moon",
-      "poster": "https://cdn.taposapp.com/poster/600x900/RKoSUfT5BljQXG5Gd8PBUDPqo5RgVU8OfO1oDvd1jHk.jpg",
-      "year": "2026",
-      "runtime": "104mins",
-      "rating": "NC16",
-      "genre": "Action/Adventure",
-      "directors": [
-        "Nelson Yeo"
-      ],
-      "cast": [
-        "Lim Shi-An",
-        "Dominick Rustam-Chartrand",
-        "Akira Huang"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-15",
-          "time": "16:30",
-          "label": "4:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2233",
-          "tags": []
-        },
-        {
-          "date": "2026-12-18",
-          "time": "16:30",
-          "label": "4:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2251",
-          "tags": []
-        },
-        {
-          "date": "2026-12-22",
-          "time": "17:30",
-          "label": "5:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2259",
-          "tags": [
-            "4K"
-          ]
-        },
-        {
-          "date": "2026-12-23",
-          "time": "16:30",
-          "label": "4:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2260",
-          "tags": [
-            "4K"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 195,
-      "slug": "the-violinist",
-      "title": "The Violinist",
-      "url": "https://filmhouse.sg/film/195/the-violinist",
-      "poster": "https://cdn.taposapp.com/poster/600x900/hizkErfZRQpX5NXDgNGg2AHiHLBEjN_oVmG8oxoUKWU.jpg",
-      "year": "2026",
-      "runtime": "114mins",
-      "rating": "PG",
-      "genre": "Animation",
-      "directors": [
-        "Ervin Han",
-        "Raúl García"
-      ],
-      "cast": [
-        "Tan Kheng Hua",
-        "Kazuya Tanabe",
-        "Adrian Pang"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-15",
-          "time": "17:00",
-          "label": "5:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2228",
-          "tags": []
-        },
-        {
-          "date": "2026-12-17",
-          "time": "16:45",
-          "label": "4:45 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2246",
-          "tags": []
-        },
-        {
-          "date": "2026-12-20",
-          "time": "20:00",
-          "label": "8:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2255",
-          "tags": []
-        }
-      ]
-    },
     {
       "id": 238,
       "slug": "all-of-a-sudden",
@@ -171,16 +21,6 @@
         "Kyōzō Nagatsuka"
       ],
       "showings": [
-        {
-          "date": "2026-12-15",
-          "time": "19:15",
-          "label": "7:15 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2221",
-          "tags": [
-            "4K"
-          ]
-        },
         {
           "date": "2026-12-16",
           "time": "16:00",
@@ -222,82 +62,6 @@
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2261",
           "tags": []
-        }
-      ]
-    },
-    {
-      "id": 217,
-      "slug": "kokuho",
-      "title": "Kokuho",
-      "url": "https://filmhouse.sg/film/217/kokuho",
-      "poster": "https://cdn.taposapp.com/poster/600x900/1N7zTZsGmJ2IrqrijtehsvW9hj41-J5mf2tp0g-NTvs.jpg",
-      "year": null,
-      "runtime": "174mins",
-      "rating": "M18",
-      "genre": "Drama",
-      "directors": [
-        "Sang-il Lee"
-      ],
-      "cast": [
-        "Ryo Yoshizawa",
-        "Ryusei Yokohama",
-        "Mitsuki Takahata"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-15",
-          "time": "19:40",
-          "label": "7:40 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2234",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 273,
-      "slug": "evil-does-not-exist",
-      "title": "Evil Does Not Exist",
-      "url": "https://filmhouse.sg/film/273/evil-does-not-exist",
-      "poster": "https://cdn.taposapp.com/poster/600x900/KdprNDYOdBrHjnVvj7fTqZy-qHtwB2YuArRhbJGUO5M.jpg",
-      "year": null,
-      "runtime": "106mins",
-      "rating": "PG",
-      "genre": "Drama",
-      "directors": [
-        "Ryusuke Hamaguchi"
-      ],
-      "cast": [
-        "Hitoshi Omika",
-        "Ryo Nishikawa",
-        "Ryuji Kosaka"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-15",
-          "time": "20:00",
-          "label": "8:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2175",
-          "tags": []
-        },
-        {
-          "date": "2026-12-19",
-          "time": "17:00",
-          "label": "5:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2176",
-          "tags": []
-        },
-        {
-          "date": "2026-12-26",
-          "time": "14:30",
-          "label": "2:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2174",
-          "tags": [
-            "LastChance"
-          ]
         }
       ]
     },
@@ -547,6 +311,60 @@
           "tags": [
             "Live Q&A"
           ]
+        },
+        {
+          "date": "2027-01-03",
+          "time": "17:00",
+          "label": "5:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2238",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": 195,
+      "slug": "the-violinist",
+      "title": "The Violinist",
+      "url": "https://filmhouse.sg/film/195/the-violinist",
+      "poster": "https://cdn.taposapp.com/poster/600x900/hizkErfZRQpX5NXDgNGg2AHiHLBEjN_oVmG8oxoUKWU.jpg",
+      "year": "2026",
+      "runtime": "114mins",
+      "rating": "PG",
+      "genre": "Animation",
+      "directors": [
+        "Ervin Han",
+        "Raúl García"
+      ],
+      "cast": [
+        "Tan Kheng Hua",
+        "Kazuya Tanabe",
+        "Adrian Pang"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-17",
+          "time": "16:45",
+          "label": "4:45 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2246",
+          "tags": []
+        },
+        {
+          "date": "2026-12-20",
+          "time": "20:00",
+          "label": "8:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2255",
+          "tags": []
+        },
+        {
+          "date": "2027-01-03",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2239",
+          "tags": []
         }
       ]
     },
@@ -649,6 +467,82 @@
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2123",
           "tags": []
+        }
+      ]
+    },
+    {
+      "id": 220,
+      "slug": "fjord",
+      "title": "Fjord",
+      "url": "https://filmhouse.sg/film/220/fjord",
+      "poster": "https://cdn.taposapp.com/poster/600x900/z_tZnLzzvZlceIGAaOPw8sHLkLVZ9-97o0JDSJj_L7M.jpg",
+      "year": "2026",
+      "runtime": "146mins",
+      "rating": "NC16",
+      "genre": "Drama",
+      "directors": [
+        "Cristian Mungiu"
+      ],
+      "cast": [
+        "Sebastian Stan",
+        "Renate Reinsve",
+        "Lisa Carlehed"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-17",
+          "time": "20:00",
+          "label": "8:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2245",
+          "tags": []
+        },
+        {
+          "date": "2026-12-22",
+          "time": "20:20",
+          "label": "8:20 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2257",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": 223,
+      "slug": "the-house-on-the-moon",
+      "title": "The House on the Moon",
+      "url": "https://filmhouse.sg/film/223/the-house-on-the-moon",
+      "poster": "https://cdn.taposapp.com/poster/600x900/RKoSUfT5BljQXG5Gd8PBUDPqo5RgVU8OfO1oDvd1jHk.jpg",
+      "year": "2026",
+      "runtime": "104mins",
+      "rating": "NC16",
+      "genre": "Action/Adventure",
+      "directors": [
+        "Nelson Yeo"
+      ],
+      "cast": [
+        "Lim Shi-An",
+        "Dominick Rustam-Chartrand",
+        "Akira Huang"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-18",
+          "time": "16:30",
+          "label": "4:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2251",
+          "tags": []
+        },
+        {
+          "date": "2026-12-22",
+          "time": "17:30",
+          "label": "5:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2259",
+          "tags": [
+            "4K"
+          ]
         }
       ]
     },
@@ -812,6 +706,53 @@
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2134",
           "tags": [
             "4K"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 273,
+      "slug": "evil-does-not-exist",
+      "title": "Evil Does Not Exist",
+      "url": "https://filmhouse.sg/film/273/evil-does-not-exist",
+      "poster": "https://cdn.taposapp.com/poster/600x900/KdprNDYOdBrHjnVvj7fTqZy-qHtwB2YuArRhbJGUO5M.jpg",
+      "year": null,
+      "runtime": "106mins",
+      "rating": "PG",
+      "genre": "Drama",
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "cast": [
+        "Hitoshi Omika",
+        "Ryo Nishikawa",
+        "Ryuji Kosaka"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-19",
+          "time": "17:00",
+          "label": "5:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2176",
+          "tags": []
+        },
+        {
+          "date": "2026-12-23",
+          "time": "16:20",
+          "label": "4:20 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2260",
+          "tags": []
+        },
+        {
+          "date": "2026-12-26",
+          "time": "14:30",
+          "label": "2:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2174",
+          "tags": [
+            "LastChance"
           ]
         }
       ]
@@ -1280,6 +1221,36 @@
           "label": "5:30 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2076",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": 158,
+      "slug": "we-are-all-strangers",
+      "title": "We Are All Strangers",
+      "url": "https://filmhouse.sg/film/158/we-are-all-strangers",
+      "poster": "https://cdn.taposapp.com/poster/600x900/SY8jBcD9yU15LbUJ6ku6aTi6E0OVzCC8QOTo2tdReqo.jpg",
+      "year": "2026",
+      "runtime": "157mins",
+      "rating": "PG13",
+      "genre": "Drama",
+      "directors": [
+        "Anthony Chen"
+      ],
+      "cast": [
+        "Regene Lim",
+        "Yeo Yann Yann",
+        "Koh Jia Ler",
+        "Andi Lim"
+      ],
+      "showings": [
+        {
+          "date": "2027-01-03",
+          "time": "13:30",
+          "label": "1:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2237",
           "tags": []
         }
       ]
