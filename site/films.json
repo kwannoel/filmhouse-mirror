@@ -1,193 +1,7 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-12-17T08:56:49.986Z",
+  "scrapedAt": "2026-12-17T15:45:16.475Z",
   "films": [
-    {
-      "id": 247,
-      "slug": "ah-girl",
-      "title": "Ah Girl",
-      "url": "https://filmhouse.sg/film/247/ah-girl",
-      "poster": "https://cdn.taposapp.com/poster/600x900/6g27gyNEo-e2vxYCuvVn9EFBqGPuQr6Cxh6mC5oN0Po.jpg",
-      "year": "2026",
-      "runtime": "99mins",
-      "rating": "PG13",
-      "genre": "Drama",
-      "directors": [
-        "Ang Geck Geck"
-      ],
-      "cast": [
-        "Xuan Jing Ong",
-        "Sydney Wong",
-        "Carrie Wong"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-17",
-          "time": "17:15",
-          "label": "5:15 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2247",
-          "tags": []
-        },
-        {
-          "date": "2026-12-22",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2240",
-          "tags": [
-            "Live Q&A"
-          ]
-        },
-        {
-          "date": "2027-01-03",
-          "time": "13:10",
-          "label": "1:10 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2237",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 253,
-      "slug": "the-lord-of-the-rings-the-fellowship-of-the-ring",
-      "title": "The Lord of the Rings: The Fellowship of the Ring",
-      "url": "https://filmhouse.sg/film/253/the-lord-of-the-rings-the-fellowship-of-the-ring",
-      "poster": "https://cdn.taposapp.com/poster/600x900/ADEAdEk1Fc93S2rAEahX5H7hd62-lJxA0dLHWXYMd3E.jpg",
-      "year": null,
-      "runtime": "179mins",
-      "rating": "PG",
-      "genre": "Action/Adventure",
-      "directors": [
-        "Peter Jackson"
-      ],
-      "cast": [
-        "Elijah Wood",
-        "Ian McKellen",
-        "Viggo Mortensen"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-17",
-          "time": "19:00",
-          "label": "7:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2125",
-          "tags": [
-            "4K"
-          ]
-        },
-        {
-          "date": "2026-12-26",
-          "time": "12:00",
-          "label": "12:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2126",
-          "tags": [
-            "4K"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 250,
-      "slug": "nausica-of-the-valley-of-the-wind",
-      "title": "Nausicaä of the Valley of the Wind",
-      "url": "https://filmhouse.sg/film/250/nausica-of-the-valley-of-the-wind",
-      "poster": "https://cdn.taposapp.com/poster/600x900/33MK6Ne1oREIrgiEEguFS8efPs2A3innIXuTDo8fajA.jpg",
-      "year": null,
-      "runtime": "117mins",
-      "rating": "PG",
-      "genre": "Animation",
-      "directors": [
-        "Hayao Miyazaki"
-      ],
-      "cast": [
-        "Sumi Shimamoto",
-        "Ichiro Nagai",
-        "Gorō Naya"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-17",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2120",
-          "tags": []
-        },
-        {
-          "date": "2026-12-20",
-          "time": "16:15",
-          "label": "4:15 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2121",
-          "tags": []
-        },
-        {
-          "date": "2026-12-23",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2122",
-          "tags": []
-        },
-        {
-          "date": "2026-12-26",
-          "time": "16:30",
-          "label": "4:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2266",
-          "tags": []
-        },
-        {
-          "date": "2026-12-27",
-          "time": "13:30",
-          "label": "1:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2123",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 220,
-      "slug": "fjord",
-      "title": "Fjord",
-      "url": "https://filmhouse.sg/film/220/fjord",
-      "poster": "https://cdn.taposapp.com/poster/600x900/z_tZnLzzvZlceIGAaOPw8sHLkLVZ9-97o0JDSJj_L7M.jpg",
-      "year": "2026",
-      "runtime": "146mins",
-      "rating": "NC16",
-      "genre": "Drama",
-      "directors": [
-        "Cristian Mungiu"
-      ],
-      "cast": [
-        "Sebastian Stan",
-        "Renate Reinsve",
-        "Lisa Carlehed"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-17",
-          "time": "20:00",
-          "label": "8:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2245",
-          "tags": []
-        },
-        {
-          "date": "2026-12-22",
-          "time": "20:20",
-          "label": "8:20 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2257",
-          "tags": []
-        }
-      ]
-    },
     {
       "id": 227,
       "slug": "look-back",
@@ -708,6 +522,38 @@
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/1984",
           "tags": []
+        },
+        {
+          "date": "2027-01-02",
+          "time": "17:00",
+          "label": "5:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2272",
+          "tags": []
+        },
+        {
+          "date": "2027-01-03",
+          "time": "17:20",
+          "label": "5:20 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2273",
+          "tags": []
+        },
+        {
+          "date": "2027-01-05",
+          "time": "20:00",
+          "label": "8:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2274",
+          "tags": []
+        },
+        {
+          "date": "2027-01-06",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2275",
+          "tags": []
         }
       ]
     },
@@ -797,6 +643,59 @@
           "label": "4:30 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2190",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": 250,
+      "slug": "nausica-of-the-valley-of-the-wind",
+      "title": "Nausicaä of the Valley of the Wind",
+      "url": "https://filmhouse.sg/film/250/nausica-of-the-valley-of-the-wind",
+      "poster": "https://cdn.taposapp.com/poster/600x900/33MK6Ne1oREIrgiEEguFS8efPs2A3innIXuTDo8fajA.jpg",
+      "year": null,
+      "runtime": "117mins",
+      "rating": "PG",
+      "genre": "Animation",
+      "directors": [
+        "Hayao Miyazaki"
+      ],
+      "cast": [
+        "Sumi Shimamoto",
+        "Ichiro Nagai",
+        "Gorō Naya"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-20",
+          "time": "16:15",
+          "label": "4:15 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2121",
+          "tags": []
+        },
+        {
+          "date": "2026-12-23",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2122",
+          "tags": []
+        },
+        {
+          "date": "2026-12-26",
+          "time": "16:30",
+          "label": "4:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2266",
+          "tags": []
+        },
+        {
+          "date": "2026-12-27",
+          "time": "13:30",
+          "label": "1:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2123",
           "tags": []
         }
       ]
@@ -964,6 +863,45 @@
       ]
     },
     {
+      "id": 247,
+      "slug": "ah-girl",
+      "title": "Ah Girl",
+      "url": "https://filmhouse.sg/film/247/ah-girl",
+      "poster": "https://cdn.taposapp.com/poster/600x900/6g27gyNEo-e2vxYCuvVn9EFBqGPuQr6Cxh6mC5oN0Po.jpg",
+      "year": "2026",
+      "runtime": "99mins",
+      "rating": "PG13",
+      "genre": "Drama",
+      "directors": [
+        "Ang Geck Geck"
+      ],
+      "cast": [
+        "Xuan Jing Ong",
+        "Sydney Wong",
+        "Carrie Wong"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-22",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2240",
+          "tags": [
+            "Live Q&A"
+          ]
+        },
+        {
+          "date": "2027-01-03",
+          "time": "13:10",
+          "label": "1:10 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2237",
+          "tags": []
+        }
+      ]
+    },
+    {
       "id": 271,
       "slug": "ryuichi-sakamoto-opus",
       "title": "Ryuichi Sakamoto | Opus",
@@ -1002,6 +940,35 @@
           "label": "4:30 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2171",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": 220,
+      "slug": "fjord",
+      "title": "Fjord",
+      "url": "https://filmhouse.sg/film/220/fjord",
+      "poster": "https://cdn.taposapp.com/poster/600x900/z_tZnLzzvZlceIGAaOPw8sHLkLVZ9-97o0JDSJj_L7M.jpg",
+      "year": "2026",
+      "runtime": "146mins",
+      "rating": "NC16",
+      "genre": "Drama",
+      "directors": [
+        "Cristian Mungiu"
+      ],
+      "cast": [
+        "Sebastian Stan",
+        "Renate Reinsve",
+        "Lisa Carlehed"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-22",
+          "time": "20:20",
+          "label": "8:20 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2257",
           "tags": []
         }
       ]
@@ -1126,6 +1093,37 @@
       ]
     },
     {
+      "id": 253,
+      "slug": "the-lord-of-the-rings-the-fellowship-of-the-ring",
+      "title": "The Lord of the Rings: The Fellowship of the Ring",
+      "url": "https://filmhouse.sg/film/253/the-lord-of-the-rings-the-fellowship-of-the-ring",
+      "poster": "https://cdn.taposapp.com/poster/600x900/ADEAdEk1Fc93S2rAEahX5H7hd62-lJxA0dLHWXYMd3E.jpg",
+      "year": null,
+      "runtime": "179mins",
+      "rating": "PG",
+      "genre": "Action/Adventure",
+      "directors": [
+        "Peter Jackson"
+      ],
+      "cast": [
+        "Elijah Wood",
+        "Ian McKellen",
+        "Viggo Mortensen"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-26",
+          "time": "12:00",
+          "label": "12:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2126",
+          "tags": [
+            "4K"
+          ]
+        }
+      ]
+    },
+    {
       "id": 246,
       "slug": "national-theatre-live-inter-alia",
       "title": "National Theatre Live: Inter Alia",
@@ -1156,6 +1154,129 @@
       ]
     },
     {
+      "id": 252,
+      "slug": "the-return",
+      "title": "The Return",
+      "url": "https://filmhouse.sg/film/252/the-return",
+      "poster": "https://cdn.taposapp.com/poster/600x900/WTt7l4RRtI0WPNAdJbQw1aut53fI_G4wdMNEJf1p6xk.jpg",
+      "year": null,
+      "runtime": "111mins",
+      "rating": "TBA",
+      "genre": "Drama",
+      "directors": [
+        "Andrey Zvyagintsev"
+      ],
+      "cast": [
+        "Vladimir Garin",
+        "Konstantin Lavronenko",
+        "Nataliya Vdovina"
+      ],
+      "showings": [
+        {
+          "date": "2027-01-02",
+          "time": "13:30",
+          "label": "1:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2277",
+          "tags": [
+            "4K"
+          ]
+        },
+        {
+          "date": "2027-01-03",
+          "time": "17:00",
+          "label": "5:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2278",
+          "tags": [
+            "4K"
+          ]
+        },
+        {
+          "date": "2027-01-06",
+          "time": "20:00",
+          "label": "8:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2279",
+          "tags": [
+            "4K"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 237,
+      "slug": "la-bola-negra",
+      "title": "La bola negra",
+      "url": "https://filmhouse.sg/film/237/la-bola-negra",
+      "poster": "https://cdn.taposapp.com/poster/600x900/KENB9JU73gBJwAHb7AYw-GKhogsOrOJVXuiUJyTPXWY.jpg",
+      "year": "2026",
+      "runtime": "159mins",
+      "rating": "R21",
+      "genre": "Drama",
+      "directors": [
+        "Javier Ambrossi",
+        "Javier Calvo"
+      ],
+      "cast": [
+        "Guitarricadelafuente",
+        "Miguel Bernardeau",
+        "Carlos González"
+      ],
+      "showings": [
+        {
+          "date": "2027-01-03",
+          "time": "13:30",
+          "label": "1:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2282",
+          "tags": [
+            "4K"
+          ]
+        },
+        {
+          "date": "2027-01-09",
+          "time": "16:30",
+          "label": "4:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2283",
+          "tags": [
+            "4K"
+          ]
+        },
+        {
+          "date": "2027-01-16",
+          "time": "16:30",
+          "label": "4:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2284",
+          "tags": [
+            "4K"
+          ]
+        },
+        {
+          "date": "2027-01-28",
+          "time": "20:00",
+          "label": "8:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2285",
+          "tags": [
+            "4K"
+          ]
+        },
+        {
+          "date": "2027-02-06",
+          "time": "20:00",
+          "label": "8:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2286",
+          "tags": [
+            "4K"
+          ]
+        }
+      ]
+    },
+    {
       "id": 158,
       "slug": "we-are-all-strangers",
       "title": "We Are All Strangers",
@@ -1181,6 +1302,43 @@
           "label": "4:00 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2238",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": 275,
+      "slug": "moonage-daydream",
+      "title": "Moonage Daydream",
+      "url": "https://filmhouse.sg/film/275/moonage-daydream",
+      "poster": "https://cdn.taposapp.com/poster/600x900/DsvN6wd9XqAuYO2vyiseCvxVRJ4jdrgEGArDqn8qUh0.jpg",
+      "year": null,
+      "runtime": "135mins",
+      "rating": "M18",
+      "genre": "Documentary",
+      "directors": [
+        "Brett Morgen"
+      ],
+      "cast": [
+        "David Bowie",
+        "Lou Reed",
+        "Tina Turner"
+      ],
+      "showings": [
+        {
+          "date": "2027-01-08",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2315",
+          "tags": []
+        },
+        {
+          "date": "2027-01-23",
+          "time": "19:15",
+          "label": "7:15 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2312",
           "tags": []
         }
       ]
