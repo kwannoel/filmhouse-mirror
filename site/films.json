@@ -1,174 +1,7 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-12-18T08:53:57.877Z",
+  "scrapedAt": "2026-12-18T15:42:45.172Z",
   "films": [
-    {
-      "id": 236,
-      "slug": "wildwood",
-      "title": "Wildwood",
-      "url": "https://filmhouse.sg/film/236/wildwood",
-      "poster": "https://cdn.taposapp.com/poster/600x900/f2RERlbD8YWOWDeLbRlltRHC0DtWohaPf0H4lZw8idc.jpg",
-      "year": "2026",
-      "runtime": "130mins",
-      "rating": "PG13",
-      "genre": "Animation",
-      "directors": [
-        "Travis Knight"
-      ],
-      "cast": [
-        "Peyton Elizabeth Lee",
-        "Jacob Tremblay",
-        "Carey Mulligan"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-18",
-          "time": "17:30",
-          "label": "5:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2252",
-          "tags": []
-        },
-        {
-          "date": "2026-12-22",
-          "time": "17:00",
-          "label": "5:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2256",
-          "tags": []
-        },
-        {
-          "date": "2026-12-25",
-          "time": "13:30",
-          "label": "1:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2292",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 238,
-      "slug": "all-of-a-sudden",
-      "title": "All of a Sudden",
-      "url": "https://filmhouse.sg/film/238/all-of-a-sudden",
-      "poster": "https://cdn.taposapp.com/poster/600x900/7E2YtV8CD6mZqQmUKkTVsBUwWeQf2BGdoGvPiRl09pI.jpg",
-      "year": null,
-      "runtime": "196mins",
-      "rating": "PG",
-      "genre": "Drama",
-      "directors": [
-        "Ryusuke Hamaguchi"
-      ],
-      "cast": [
-        "Virginie Efira",
-        "Tao Okamoto",
-        "Kyōzō Nagatsuka"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-18",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2250",
-          "tags": []
-        },
-        {
-          "date": "2026-12-19",
-          "time": "16:20",
-          "label": "4:20 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2242",
-          "tags": []
-        },
-        {
-          "date": "2026-12-20",
-          "time": "19:20",
-          "label": "7:20 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2253",
-          "tags": []
-        },
-        {
-          "date": "2026-12-23",
-          "time": "16:00",
-          "label": "4:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2261",
-          "tags": []
-        },
-        {
-          "date": "2026-12-24",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2291",
-          "tags": []
-        },
-        {
-          "date": "2026-12-25",
-          "time": "13:00",
-          "label": "1:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2293",
-          "tags": []
-        },
-        {
-          "date": "2026-12-26",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2294",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 256,
-      "slug": "carol",
-      "title": "Carol",
-      "url": "https://filmhouse.sg/film/256/carol",
-      "poster": "https://cdn.taposapp.com/poster/600x900/QpHWDZcD43EqIsKWqvc87DhhhITvjJqk-YFm1bNdWZk.jpg",
-      "year": null,
-      "runtime": "118mins",
-      "rating": "R21",
-      "genre": "Drama",
-      "directors": [
-        "Todd Haynes"
-      ],
-      "cast": [
-        "Cate Blanchett",
-        "Rooney Mara",
-        "Kyle Chandler"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-18",
-          "time": "20:30",
-          "label": "8:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2069",
-          "tags": []
-        },
-        {
-          "date": "2026-12-25",
-          "time": "20:30",
-          "label": "8:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2070",
-          "tags": []
-        },
-        {
-          "date": "2026-12-27",
-          "time": "17:30",
-          "label": "5:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2071",
-          "tags": []
-        }
-      ]
-    },
     {
       "id": 108,
       "slug": "spirited-away-25th-anniversary-special-screening",
@@ -289,6 +122,75 @@
       ]
     },
     {
+      "id": 238,
+      "slug": "all-of-a-sudden",
+      "title": "All of a Sudden",
+      "url": "https://filmhouse.sg/film/238/all-of-a-sudden",
+      "poster": "https://cdn.taposapp.com/poster/600x900/7E2YtV8CD6mZqQmUKkTVsBUwWeQf2BGdoGvPiRl09pI.jpg",
+      "year": null,
+      "runtime": "196mins",
+      "rating": "PG",
+      "genre": "Drama",
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "cast": [
+        "Virginie Efira",
+        "Tao Okamoto",
+        "Kyōzō Nagatsuka"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-19",
+          "time": "16:20",
+          "label": "4:20 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2242",
+          "tags": []
+        },
+        {
+          "date": "2026-12-20",
+          "time": "19:20",
+          "label": "7:20 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2253",
+          "tags": []
+        },
+        {
+          "date": "2026-12-23",
+          "time": "16:00",
+          "label": "4:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2261",
+          "tags": []
+        },
+        {
+          "date": "2026-12-24",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2291",
+          "tags": []
+        },
+        {
+          "date": "2026-12-25",
+          "time": "13:00",
+          "label": "1:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2293",
+          "tags": []
+        },
+        {
+          "date": "2026-12-26",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2294",
+          "tags": []
+        }
+      ]
+    },
+    {
       "id": 273,
       "slug": "evil-does-not-exist",
       "title": "Evil Does Not Exist",
@@ -369,6 +271,32 @@
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2089",
           "tags": []
+        },
+        {
+          "date": "2027-01-02",
+          "time": "14:30",
+          "label": "2:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2267",
+          "tags": []
+        },
+        {
+          "date": "2027-01-10",
+          "time": "13:30",
+          "label": "1:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2268",
+          "tags": []
+        },
+        {
+          "date": "2027-01-20",
+          "time": "20:00",
+          "label": "8:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2269",
+          "tags": [
+            "LastChance"
+          ]
         }
       ]
     },
@@ -589,7 +517,9 @@
           "label": "4:30 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2190",
-          "tags": []
+          "tags": [
+            "LastChance"
+          ]
         }
       ]
     },
@@ -857,6 +787,43 @@
           "label": "5:00 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2297",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": 236,
+      "slug": "wildwood",
+      "title": "Wildwood",
+      "url": "https://filmhouse.sg/film/236/wildwood",
+      "poster": "https://cdn.taposapp.com/poster/600x900/f2RERlbD8YWOWDeLbRlltRHC0DtWohaPf0H4lZw8idc.jpg",
+      "year": "2026",
+      "runtime": "130mins",
+      "rating": "PG13",
+      "genre": "Animation",
+      "directors": [
+        "Travis Knight"
+      ],
+      "cast": [
+        "Peyton Elizabeth Lee",
+        "Jacob Tremblay",
+        "Carey Mulligan"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-22",
+          "time": "17:00",
+          "label": "5:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2256",
+          "tags": []
+        },
+        {
+          "date": "2026-12-25",
+          "time": "13:30",
+          "label": "1:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2292",
           "tags": []
         }
       ]
@@ -1163,6 +1130,61 @@
       ]
     },
     {
+      "id": 256,
+      "slug": "carol",
+      "title": "Carol",
+      "url": "https://filmhouse.sg/film/256/carol",
+      "poster": "https://cdn.taposapp.com/poster/600x900/QpHWDZcD43EqIsKWqvc87DhhhITvjJqk-YFm1bNdWZk.jpg",
+      "year": null,
+      "runtime": "118mins",
+      "rating": "R21",
+      "genre": "Drama",
+      "directors": [
+        "Todd Haynes"
+      ],
+      "cast": [
+        "Cate Blanchett",
+        "Rooney Mara",
+        "Kyle Chandler"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-25",
+          "time": "20:30",
+          "label": "8:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2070",
+          "tags": []
+        },
+        {
+          "date": "2026-12-27",
+          "time": "17:30",
+          "label": "5:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2071",
+          "tags": []
+        },
+        {
+          "date": "2027-01-03",
+          "time": "14:30",
+          "label": "2:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2270",
+          "tags": []
+        },
+        {
+          "date": "2027-01-09",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2271",
+          "tags": [
+            "LastChance"
+          ]
+        }
+      ]
+    },
+    {
       "id": 253,
       "slug": "the-lord-of-the-rings-the-fellowship-of-the-ring",
       "title": "The Lord of the Rings: The Fellowship of the Ring",
@@ -1414,112 +1436,6 @@
       ]
     },
     {
-      "id": 279,
-      "slug": "blade-runner",
-      "title": "Blade Runner",
-      "url": "https://filmhouse.sg/film/279/blade-runner",
-      "poster": "https://cdn.taposapp.com/poster/600x900/icP24cm5Wqr7sk8NGDMZN7AJFVMhvphblyy0LjSaQGU.jpg",
-      "year": null,
-      "runtime": "118mins",
-      "rating": "NC16",
-      "genre": "Sci-Fi/Fantasy",
-      "directors": [
-        "Ridley Scott"
-      ],
-      "cast": [
-        "Harrison Ford",
-        "Rutger Hauer",
-        "Sean Young"
-      ],
-      "showings": [
-        {
-          "date": "2027-01-08",
-          "time": "20:30",
-          "label": "8:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2328",
-          "tags": []
-        },
-        {
-          "date": "2027-01-16",
-          "time": "13:45",
-          "label": "1:45 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2329",
-          "tags": []
-        },
-        {
-          "date": "2027-01-24",
-          "time": "14:00",
-          "label": "2:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2330",
-          "tags": []
-        },
-        {
-          "date": "2027-01-28",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2331",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 280,
-      "slug": "blade-runner-2049",
-      "title": "Blade Runner 2049",
-      "url": "https://filmhouse.sg/film/280/blade-runner-2049",
-      "poster": "https://cdn.taposapp.com/poster/600x900/3nLq9Z_TMVLiTvJV-0bRkmHRPwoZg59IKWV5QeL0GP4.jpg",
-      "year": null,
-      "runtime": "164mins",
-      "rating": "M18",
-      "genre": "Sci-Fi/Fantasy",
-      "directors": [
-        "Denis Villeneuve"
-      ],
-      "cast": [
-        "Ryan Gosling",
-        "Harrison Ford",
-        "Ana de Armas"
-      ],
-      "showings": [
-        {
-          "date": "2027-01-09",
-          "time": "13:00",
-          "label": "1:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2332",
-          "tags": []
-        },
-        {
-          "date": "2027-01-12",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2333",
-          "tags": []
-        },
-        {
-          "date": "2027-01-17",
-          "time": "16:50",
-          "label": "4:50 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2334",
-          "tags": []
-        },
-        {
-          "date": "2027-01-24",
-          "time": "16:50",
-          "label": "4:50 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2335",
-          "tags": []
-        }
-      ]
-    },
-    {
       "id": 276,
       "slug": "the-matrix",
       "title": "The Matrix",
@@ -1619,46 +1535,50 @@
       ]
     },
     {
-      "id": 282,
-      "slug": "ex-machina",
-      "title": "Ex Machina",
-      "url": "https://filmhouse.sg/film/282/ex-machina",
-      "poster": "https://cdn.taposapp.com/poster/600x900/nqvi0-BRsPPFGJMmYKixPcD9qE-fKGuZqQXgyi79Ob4.jpg",
+      "id": 279,
+      "slug": "blade-runner",
+      "title": "Blade Runner",
+      "url": "https://filmhouse.sg/film/279/blade-runner",
+      "poster": "https://cdn.taposapp.com/poster/600x900/icP24cm5Wqr7sk8NGDMZN7AJFVMhvphblyy0LjSaQGU.jpg",
       "year": null,
-      "runtime": "108mins",
-      "rating": "M18",
+      "runtime": "118mins",
+      "rating": "NC16",
       "genre": "Sci-Fi/Fantasy",
       "directors": [
-        "Alex Garland"
+        "Ridley Scott"
       ],
       "cast": [
-        "Domhnall Gleeson",
-        "Alicia Vikander",
-        "Oscar Isaac"
+        "Harrison Ford",
+        "Rutger Hauer",
+        "Sean Young"
       ],
       "showings": [
         {
-          "date": "2027-01-13",
-          "time": "20:00",
-          "label": "8:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2321",
-          "tags": []
-        },
-        {
           "date": "2027-01-16",
-          "time": "17:00",
-          "label": "5:00 pm",
+          "time": "13:45",
+          "label": "1:45 pm",
           "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2322",
-          "tags": []
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2329",
+          "tags": [
+            "4K"
+          ]
         },
         {
-          "date": "2027-01-27",
-          "time": "19:15",
-          "label": "7:15 pm",
+          "date": "2027-01-24",
+          "time": "14:00",
+          "label": "2:00 pm",
           "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2323",
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2330",
+          "tags": [
+            "4K"
+          ]
+        },
+        {
+          "date": "2027-01-28",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2331",
           "tags": []
         }
       ]
@@ -1701,6 +1621,47 @@
       ]
     },
     {
+      "id": 280,
+      "slug": "blade-runner-2049",
+      "title": "Blade Runner 2049",
+      "url": "https://filmhouse.sg/film/280/blade-runner-2049",
+      "poster": "https://cdn.taposapp.com/poster/600x900/3nLq9Z_TMVLiTvJV-0bRkmHRPwoZg59IKWV5QeL0GP4.jpg",
+      "year": null,
+      "runtime": "164mins",
+      "rating": "M18",
+      "genre": "Sci-Fi/Fantasy",
+      "directors": [
+        "Denis Villeneuve"
+      ],
+      "cast": [
+        "Ryan Gosling",
+        "Harrison Ford",
+        "Ana de Armas"
+      ],
+      "showings": [
+        {
+          "date": "2027-01-17",
+          "time": "16:50",
+          "label": "4:50 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2334",
+          "tags": [
+            "4K"
+          ]
+        },
+        {
+          "date": "2027-01-24",
+          "time": "16:50",
+          "label": "4:50 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2335",
+          "tags": [
+            "4K"
+          ]
+        }
+      ]
+    },
+    {
       "id": 274,
       "slug": "the-last-sunset-by-dawn-ng",
       "title": "The Last Sunset by Dawn Ng",
@@ -1721,6 +1682,35 @@
           "label": "8:30 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2207",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": 282,
+      "slug": "ex-machina",
+      "title": "Ex Machina",
+      "url": "https://filmhouse.sg/film/282/ex-machina",
+      "poster": "https://cdn.taposapp.com/poster/600x900/nqvi0-BRsPPFGJMmYKixPcD9qE-fKGuZqQXgyi79Ob4.jpg",
+      "year": null,
+      "runtime": "108mins",
+      "rating": "M18",
+      "genre": "Sci-Fi/Fantasy",
+      "directors": [
+        "Alex Garland"
+      ],
+      "cast": [
+        "Domhnall Gleeson",
+        "Alicia Vikander",
+        "Oscar Isaac"
+      ],
+      "showings": [
+        {
+          "date": "2027-01-27",
+          "time": "19:15",
+          "label": "7:15 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2323",
           "tags": []
         }
       ]
