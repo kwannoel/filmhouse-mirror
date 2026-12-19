@@ -1,195 +1,7 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-12-18T23:45:22.776Z",
+  "scrapedAt": "2026-12-19T08:42:21.334Z",
   "films": [
-    {
-      "id": 108,
-      "slug": "spirited-away-25th-anniversary-special-screening",
-      "title": "Spirited Away (25th Anniversary Special Screening)",
-      "url": "https://filmhouse.sg/film/108/spirited-away-25th-anniversary-special-screening",
-      "poster": "https://cdn.taposapp.com/poster/600x900/le61iNnZK_0ioRwIZQTXxgg8DNxPcLYj4VtXA9Vy05c.jpg",
-      "year": "2001",
-      "runtime": "125mins",
-      "rating": "PG",
-      "genre": "Animation",
-      "directors": [
-        "Hayao Miyazaki"
-      ],
-      "cast": [
-        "Rumi Hiiragi",
-        "Miyu Irino",
-        "Mari Natsuki"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-19",
-          "time": "11:30",
-          "label": "11:30 am",
-          "soldOut": true,
-          "bookUrl": null,
-          "tags": [
-            "Live Q&A"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "13:50",
-          "label": "1:50 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2205",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 249,
-      "slug": "pom-poko",
-      "title": "Pom Poko",
-      "url": "https://filmhouse.sg/film/249/pom-poko",
-      "poster": "https://cdn.taposapp.com/poster/600x900/Jv7rBSWQxRSrhzTubIBOECFkZA4VnNblb4X3Yy-Nqfg.jpg",
-      "year": null,
-      "runtime": "119mins",
-      "rating": "PG",
-      "genre": "Animation",
-      "directors": [
-        "Isao Takahata"
-      ],
-      "cast": [
-        "Makoto Nonomura",
-        "Nijiko Kiyokawa",
-        "Shigeru Izumiya"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-19",
-          "time": "13:30",
-          "label": "1:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2104",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 269,
-      "slug": "the-lord-of-the-rings-the-return-of-the-king",
-      "title": "The Lord of the Rings: The Return of the King",
-      "url": "https://filmhouse.sg/film/269/the-lord-of-the-rings-the-return-of-the-king",
-      "poster": "https://cdn.taposapp.com/poster/600x900/0ltULaIANRCxuwROtJhW8qsHIbTaQU1o4Zxxj0wnTz4.jpg",
-      "year": null,
-      "runtime": "201mins",
-      "rating": "PG",
-      "genre": "Action/Adventure",
-      "directors": [
-        "Peter Jackson"
-      ],
-      "cast": [
-        "Elijah Wood",
-        "Ian McKellen",
-        "Viggo Mortensen"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-19",
-          "time": "15:00",
-          "label": "3:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2132",
-          "tags": [
-            "4K"
-          ]
-        },
-        {
-          "date": "2026-12-26",
-          "time": "20:00",
-          "label": "8:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2133",
-          "tags": [
-            "4K"
-          ]
-        },
-        {
-          "date": "2026-12-27",
-          "time": "13:00",
-          "label": "1:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2134",
-          "tags": [
-            "4K"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 238,
-      "slug": "all-of-a-sudden",
-      "title": "All of a Sudden",
-      "url": "https://filmhouse.sg/film/238/all-of-a-sudden",
-      "poster": "https://cdn.taposapp.com/poster/600x900/7E2YtV8CD6mZqQmUKkTVsBUwWeQf2BGdoGvPiRl09pI.jpg",
-      "year": null,
-      "runtime": "196mins",
-      "rating": "PG",
-      "genre": "Drama",
-      "directors": [
-        "Ryusuke Hamaguchi"
-      ],
-      "cast": [
-        "Virginie Efira",
-        "Tao Okamoto",
-        "Kyōzō Nagatsuka"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-19",
-          "time": "16:20",
-          "label": "4:20 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2242",
-          "tags": []
-        },
-        {
-          "date": "2026-12-20",
-          "time": "19:20",
-          "label": "7:20 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2253",
-          "tags": []
-        },
-        {
-          "date": "2026-12-23",
-          "time": "16:00",
-          "label": "4:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2261",
-          "tags": []
-        },
-        {
-          "date": "2026-12-24",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2291",
-          "tags": []
-        },
-        {
-          "date": "2026-12-25",
-          "time": "13:00",
-          "label": "1:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2293",
-          "tags": []
-        },
-        {
-          "date": "2026-12-26",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2294",
-          "tags": []
-        }
-      ]
-    },
     {
       "id": 273,
       "slug": "evil-does-not-exist",
@@ -660,6 +472,67 @@
             "4K",
             "LastChance"
           ]
+        }
+      ]
+    },
+    {
+      "id": 238,
+      "slug": "all-of-a-sudden",
+      "title": "All of a Sudden",
+      "url": "https://filmhouse.sg/film/238/all-of-a-sudden",
+      "poster": "https://cdn.taposapp.com/poster/600x900/7E2YtV8CD6mZqQmUKkTVsBUwWeQf2BGdoGvPiRl09pI.jpg",
+      "year": null,
+      "runtime": "196mins",
+      "rating": "PG",
+      "genre": "Drama",
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "cast": [
+        "Virginie Efira",
+        "Tao Okamoto",
+        "Kyōzō Nagatsuka"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-20",
+          "time": "19:20",
+          "label": "7:20 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2253",
+          "tags": []
+        },
+        {
+          "date": "2026-12-23",
+          "time": "16:00",
+          "label": "4:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2261",
+          "tags": []
+        },
+        {
+          "date": "2026-12-24",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2291",
+          "tags": []
+        },
+        {
+          "date": "2026-12-25",
+          "time": "13:00",
+          "label": "1:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2293",
+          "tags": []
+        },
+        {
+          "date": "2026-12-26",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2294",
+          "tags": []
         }
       ]
     },
@@ -1242,6 +1115,47 @@
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2076",
           "tags": []
+        }
+      ]
+    },
+    {
+      "id": 269,
+      "slug": "the-lord-of-the-rings-the-return-of-the-king",
+      "title": "The Lord of the Rings: The Return of the King",
+      "url": "https://filmhouse.sg/film/269/the-lord-of-the-rings-the-return-of-the-king",
+      "poster": "https://cdn.taposapp.com/poster/600x900/0ltULaIANRCxuwROtJhW8qsHIbTaQU1o4Zxxj0wnTz4.jpg",
+      "year": null,
+      "runtime": "201mins",
+      "rating": "PG",
+      "genre": "Action/Adventure",
+      "directors": [
+        "Peter Jackson"
+      ],
+      "cast": [
+        "Elijah Wood",
+        "Ian McKellen",
+        "Viggo Mortensen"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-26",
+          "time": "20:00",
+          "label": "8:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2133",
+          "tags": [
+            "4K"
+          ]
+        },
+        {
+          "date": "2026-12-27",
+          "time": "13:00",
+          "label": "1:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2134",
+          "tags": [
+            "4K"
+          ]
         }
       ]
     },
