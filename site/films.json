@@ -1,6 +1,6 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-12-19T14:44:36.202Z",
+  "scrapedAt": "2026-12-19T18:55:53.935Z",
   "films": [
     {
       "id": 239,
@@ -25,8 +25,8 @@
           "date": "2026-12-20",
           "time": "13:30",
           "label": "1:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/1984",
+          "soldOut": true,
+          "bookUrl": null,
           "tags": []
         },
         {
