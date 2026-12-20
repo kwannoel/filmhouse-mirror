@@ -1,239 +1,7 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-12-20T05:44:55.174Z",
+  "scrapedAt": "2026-12-20T11:14:37.973Z",
   "films": [
-    {
-      "id": 254,
-      "slug": "paprika",
-      "title": "Paprika",
-      "url": "https://filmhouse.sg/film/254/paprika",
-      "poster": "https://cdn.taposapp.com/poster/600x900/kQmsEYLLgcJMbDif2Mv5EuGIRoqLOfa4oqJxnud3_ms.jpg",
-      "year": null,
-      "runtime": "90mins",
-      "rating": "NC16",
-      "genre": "Animation",
-      "directors": [
-        "Satoshi Kon"
-      ],
-      "cast": [
-        "Megumi Hayashibara",
-        "Tohru Emori",
-        "Katsunosuke Hori"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-20",
-          "time": "14:00",
-          "label": "2:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2244",
-          "tags": []
-        },
-        {
-          "date": "2026-12-25",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2264",
-          "tags": []
-        },
-        {
-          "date": "2026-12-26",
-          "time": "13:30",
-          "label": "1:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2265",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 260,
-      "slug": "tokyo-godfathers",
-      "title": "Tokyo Godfathers",
-      "url": "https://filmhouse.sg/film/260/tokyo-godfathers",
-      "poster": "https://cdn.taposapp.com/poster/600x900/1dpCdlHn9kgfbIqsyx7tQhNR7xGBimZpzQEv7pUOSLU.jpg",
-      "year": "2003",
-      "runtime": "92mins",
-      "rating": "PG",
-      "genre": "Animation",
-      "directors": [
-        "Satoshi Kon"
-      ],
-      "cast": [
-        "Aya Okamoto",
-        "Yoshiaki Umegaki",
-        "Tohru Emori"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-20",
-          "time": "14:30",
-          "label": "2:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2090",
-          "tags": []
-        },
-        {
-          "date": "2026-12-24",
-          "time": "20:30",
-          "label": "8:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2189",
-          "tags": []
-        },
-        {
-          "date": "2027-01-02",
-          "time": "16:30",
-          "label": "4:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2190",
-          "tags": [
-            "LastChance"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 250,
-      "slug": "nausica-of-the-valley-of-the-wind",
-      "title": "Nausicaä of the Valley of the Wind",
-      "url": "https://filmhouse.sg/film/250/nausica-of-the-valley-of-the-wind",
-      "poster": "https://cdn.taposapp.com/poster/600x900/33MK6Ne1oREIrgiEEguFS8efPs2A3innIXuTDo8fajA.jpg",
-      "year": null,
-      "runtime": "117mins",
-      "rating": "PG",
-      "genre": "Animation",
-      "directors": [
-        "Hayao Miyazaki"
-      ],
-      "cast": [
-        "Sumi Shimamoto",
-        "Ichiro Nagai",
-        "Gorō Naya"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-20",
-          "time": "16:15",
-          "label": "4:15 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2121",
-          "tags": []
-        },
-        {
-          "date": "2026-12-23",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2122",
-          "tags": []
-        },
-        {
-          "date": "2026-12-26",
-          "time": "16:30",
-          "label": "4:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2266",
-          "tags": []
-        },
-        {
-          "date": "2026-12-27",
-          "time": "13:30",
-          "label": "1:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2123",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 258,
-      "slug": "little-women",
-      "title": "Little Women",
-      "url": "https://filmhouse.sg/film/258/little-women",
-      "poster": "https://cdn.taposapp.com/poster/600x900/QLLM5R2OdUSJfad_wlu_RCOQGw9_xdUo_5IMoIwlCH0.jpg",
-      "year": null,
-      "runtime": "135mins",
-      "rating": "PG",
-      "genre": "Drama",
-      "directors": [
-        "Greta Gerwig"
-      ],
-      "cast": [
-        "Saoirse Ronan",
-        "Emma Watson",
-        "Florence Pugh"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-20",
-          "time": "16:45",
-          "label": "4:45 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2084",
-          "tags": []
-        },
-        {
-          "date": "2026-12-24",
-          "time": "20:00",
-          "label": "8:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2085",
-          "tags": []
-        },
-        {
-          "date": "2026-12-26",
-          "time": "20:30",
-          "label": "8:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2086",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 212,
-      "slug": "love-letter-4k-restoration",
-      "title": "Love Letter (4K Restoration)",
-      "url": "https://filmhouse.sg/film/212/love-letter-4k-restoration",
-      "poster": "https://cdn.taposapp.com/poster/600x900/msjFPL-hD0X10ORGJJfcBfkg73s-5_W-wWQk4kDLB0E.jpg",
-      "year": "1995",
-      "runtime": "117mins",
-      "rating": "PG",
-      "genre": "Romance/Drama",
-      "directors": [
-        "Shunji Iwai"
-      ],
-      "cast": [
-        "Miho Nakayama",
-        "Etsushi Toyokawa",
-        "Miki Sakai"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-20",
-          "time": "17:15",
-          "label": "5:15 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2183",
-          "tags": [
-            "4K"
-          ]
-        },
-        {
-          "date": "2026-12-25",
-          "time": "17:30",
-          "label": "5:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2184",
-          "tags": [
-            "4K",
-            "LastChance"
-          ]
-        }
-      ]
-    },
     {
       "id": 238,
       "slug": "all-of-a-sudden",
@@ -715,6 +483,51 @@
       ]
     },
     {
+      "id": 250,
+      "slug": "nausica-of-the-valley-of-the-wind",
+      "title": "Nausicaä of the Valley of the Wind",
+      "url": "https://filmhouse.sg/film/250/nausica-of-the-valley-of-the-wind",
+      "poster": "https://cdn.taposapp.com/poster/600x900/33MK6Ne1oREIrgiEEguFS8efPs2A3innIXuTDo8fajA.jpg",
+      "year": null,
+      "runtime": "117mins",
+      "rating": "PG",
+      "genre": "Animation",
+      "directors": [
+        "Hayao Miyazaki"
+      ],
+      "cast": [
+        "Sumi Shimamoto",
+        "Ichiro Nagai",
+        "Gorō Naya"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-23",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2122",
+          "tags": []
+        },
+        {
+          "date": "2026-12-26",
+          "time": "16:30",
+          "label": "4:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2266",
+          "tags": []
+        },
+        {
+          "date": "2026-12-27",
+          "time": "13:30",
+          "label": "1:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2123",
+          "tags": []
+        }
+      ]
+    },
+    {
       "id": 232,
       "slug": "amlie-25th-anniversary",
       "title": "Amélie (25th Anniversary)",
@@ -755,6 +568,82 @@
           "label": "7:30 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2187",
+          "tags": [
+            "LastChance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 258,
+      "slug": "little-women",
+      "title": "Little Women",
+      "url": "https://filmhouse.sg/film/258/little-women",
+      "poster": "https://cdn.taposapp.com/poster/600x900/QLLM5R2OdUSJfad_wlu_RCOQGw9_xdUo_5IMoIwlCH0.jpg",
+      "year": null,
+      "runtime": "135mins",
+      "rating": "PG",
+      "genre": "Drama",
+      "directors": [
+        "Greta Gerwig"
+      ],
+      "cast": [
+        "Saoirse Ronan",
+        "Emma Watson",
+        "Florence Pugh"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-24",
+          "time": "20:00",
+          "label": "8:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2085",
+          "tags": []
+        },
+        {
+          "date": "2026-12-26",
+          "time": "20:30",
+          "label": "8:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2086",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": 260,
+      "slug": "tokyo-godfathers",
+      "title": "Tokyo Godfathers",
+      "url": "https://filmhouse.sg/film/260/tokyo-godfathers",
+      "poster": "https://cdn.taposapp.com/poster/600x900/1dpCdlHn9kgfbIqsyx7tQhNR7xGBimZpzQEv7pUOSLU.jpg",
+      "year": "2003",
+      "runtime": "92mins",
+      "rating": "PG",
+      "genre": "Animation",
+      "directors": [
+        "Satoshi Kon"
+      ],
+      "cast": [
+        "Aya Okamoto",
+        "Yoshiaki Umegaki",
+        "Tohru Emori"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-24",
+          "time": "20:30",
+          "label": "8:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2189",
+          "tags": []
+        },
+        {
+          "date": "2027-01-02",
+          "time": "16:30",
+          "label": "4:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2190",
           "tags": [
             "LastChance"
           ]
@@ -851,6 +740,75 @@
           "label": "8:30 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2298",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": 212,
+      "slug": "love-letter-4k-restoration",
+      "title": "Love Letter (4K Restoration)",
+      "url": "https://filmhouse.sg/film/212/love-letter-4k-restoration",
+      "poster": "https://cdn.taposapp.com/poster/600x900/msjFPL-hD0X10ORGJJfcBfkg73s-5_W-wWQk4kDLB0E.jpg",
+      "year": "1995",
+      "runtime": "117mins",
+      "rating": "PG",
+      "genre": "Romance/Drama",
+      "directors": [
+        "Shunji Iwai"
+      ],
+      "cast": [
+        "Miho Nakayama",
+        "Etsushi Toyokawa",
+        "Miki Sakai"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-25",
+          "time": "17:30",
+          "label": "5:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2184",
+          "tags": [
+            "4K",
+            "LastChance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 254,
+      "slug": "paprika",
+      "title": "Paprika",
+      "url": "https://filmhouse.sg/film/254/paprika",
+      "poster": "https://cdn.taposapp.com/poster/600x900/kQmsEYLLgcJMbDif2Mv5EuGIRoqLOfa4oqJxnud3_ms.jpg",
+      "year": null,
+      "runtime": "90mins",
+      "rating": "NC16",
+      "genre": "Animation",
+      "directors": [
+        "Satoshi Kon"
+      ],
+      "cast": [
+        "Megumi Hayashibara",
+        "Tohru Emori",
+        "Katsunosuke Hori"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-25",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2264",
+          "tags": []
+        },
+        {
+          "date": "2026-12-26",
+          "time": "13:30",
+          "label": "1:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2265",
           "tags": []
         }
       ]
@@ -1539,8 +1497,8 @@
           "date": "2027-01-22",
           "time": "20:30",
           "label": "8:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2207",
+          "soldOut": true,
+          "bookUrl": null,
           "tags": []
         }
       ]
