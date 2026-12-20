@@ -1,151 +1,7 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-12-20T11:14:37.973Z",
+  "scrapedAt": "2026-12-20T16:14:08.530Z",
   "films": [
-    {
-      "id": 238,
-      "slug": "all-of-a-sudden",
-      "title": "All of a Sudden",
-      "url": "https://filmhouse.sg/film/238/all-of-a-sudden",
-      "poster": "https://cdn.taposapp.com/poster/600x900/7E2YtV8CD6mZqQmUKkTVsBUwWeQf2BGdoGvPiRl09pI.jpg",
-      "year": null,
-      "runtime": "196mins",
-      "rating": "PG",
-      "genre": "Drama",
-      "directors": [
-        "Ryusuke Hamaguchi"
-      ],
-      "cast": [
-        "Virginie Efira",
-        "Tao Okamoto",
-        "Kyōzō Nagatsuka"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-20",
-          "time": "19:20",
-          "label": "7:20 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2253",
-          "tags": []
-        },
-        {
-          "date": "2026-12-23",
-          "time": "16:00",
-          "label": "4:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2261",
-          "tags": []
-        },
-        {
-          "date": "2026-12-24",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2291",
-          "tags": []
-        },
-        {
-          "date": "2026-12-25",
-          "time": "13:00",
-          "label": "1:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2293",
-          "tags": []
-        },
-        {
-          "date": "2026-12-26",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2294",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 195,
-      "slug": "the-violinist",
-      "title": "The Violinist",
-      "url": "https://filmhouse.sg/film/195/the-violinist",
-      "poster": "https://cdn.taposapp.com/poster/600x900/hizkErfZRQpX5NXDgNGg2AHiHLBEjN_oVmG8oxoUKWU.jpg",
-      "year": "2026",
-      "runtime": "114mins",
-      "rating": "PG",
-      "genre": "Animation",
-      "directors": [
-        "Ervin Han",
-        "Raúl García"
-      ],
-      "cast": [
-        "Tan Kheng Hua",
-        "Kazuya Tanabe",
-        "Adrian Pang"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-20",
-          "time": "20:00",
-          "label": "8:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2255",
-          "tags": []
-        },
-        {
-          "date": "2026-12-24",
-          "time": "16:50",
-          "label": "4:50 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2289",
-          "tags": []
-        },
-        {
-          "date": "2027-01-03",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2239",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 85,
-      "slug": "la-la-land-10th-anniversary",
-      "title": "La La Land (10th Anniversary)",
-      "url": "https://filmhouse.sg/film/85/la-la-land-10th-anniversary",
-      "poster": "https://cdn.taposapp.com/poster/600x900/8KqeC357tt7n1t_tLUjlUQy_-E-Q-iR2l0eGfpeIeeQ.jpg",
-      "year": "2016",
-      "runtime": "129mins",
-      "rating": "PG13",
-      "genre": "Musical",
-      "directors": [
-        "Damien Chazelle"
-      ],
-      "cast": [
-        "Ryan Gosling",
-        "Emma Stone",
-        "John Legend"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-20",
-          "time": "20:30",
-          "label": "8:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2254",
-          "tags": []
-        },
-        {
-          "date": "2026-12-25",
-          "time": "17:00",
-          "label": "5:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2263",
-          "tags": []
-        }
-      ]
-    },
     {
       "id": 227,
       "slug": "look-back",
@@ -403,6 +259,59 @@
       ]
     },
     {
+      "id": 238,
+      "slug": "all-of-a-sudden",
+      "title": "All of a Sudden",
+      "url": "https://filmhouse.sg/film/238/all-of-a-sudden",
+      "poster": "https://cdn.taposapp.com/poster/600x900/7E2YtV8CD6mZqQmUKkTVsBUwWeQf2BGdoGvPiRl09pI.jpg",
+      "year": null,
+      "runtime": "196mins",
+      "rating": "PG",
+      "genre": "Drama",
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "cast": [
+        "Virginie Efira",
+        "Tao Okamoto",
+        "Kyōzō Nagatsuka"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-23",
+          "time": "16:00",
+          "label": "4:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2261",
+          "tags": []
+        },
+        {
+          "date": "2026-12-24",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2291",
+          "tags": []
+        },
+        {
+          "date": "2026-12-25",
+          "time": "13:00",
+          "label": "1:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2293",
+          "tags": []
+        },
+        {
+          "date": "2026-12-26",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2294",
+          "tags": []
+        }
+      ]
+    },
+    {
       "id": 273,
       "slug": "evil-does-not-exist",
       "title": "Evil Does Not Exist",
@@ -575,6 +484,44 @@
       ]
     },
     {
+      "id": 195,
+      "slug": "the-violinist",
+      "title": "The Violinist",
+      "url": "https://filmhouse.sg/film/195/the-violinist",
+      "poster": "https://cdn.taposapp.com/poster/600x900/hizkErfZRQpX5NXDgNGg2AHiHLBEjN_oVmG8oxoUKWU.jpg",
+      "year": "2026",
+      "runtime": "114mins",
+      "rating": "PG",
+      "genre": "Animation",
+      "directors": [
+        "Ervin Han",
+        "Raúl García"
+      ],
+      "cast": [
+        "Tan Kheng Hua",
+        "Kazuya Tanabe",
+        "Adrian Pang"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-24",
+          "time": "16:50",
+          "label": "4:50 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2289",
+          "tags": []
+        },
+        {
+          "date": "2027-01-03",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2239",
+          "tags": []
+        }
+      ]
+    },
+    {
       "id": 258,
       "slug": "little-women",
       "title": "Little Women",
@@ -740,6 +687,35 @@
           "label": "8:30 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2298",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "slug": "la-la-land-10th-anniversary",
+      "title": "La La Land (10th Anniversary)",
+      "url": "https://filmhouse.sg/film/85/la-la-land-10th-anniversary",
+      "poster": "https://cdn.taposapp.com/poster/600x900/8KqeC357tt7n1t_tLUjlUQy_-E-Q-iR2l0eGfpeIeeQ.jpg",
+      "year": "2016",
+      "runtime": "129mins",
+      "rating": "PG13",
+      "genre": "Musical",
+      "directors": [
+        "Damien Chazelle"
+      ],
+      "cast": [
+        "Ryan Gosling",
+        "Emma Stone",
+        "John Legend"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-25",
+          "time": "17:00",
+          "label": "5:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2263",
           "tags": []
         }
       ]
