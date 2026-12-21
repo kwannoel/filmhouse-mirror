@@ -1,6 +1,6 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-12-20T16:14:08.530Z",
+  "scrapedAt": "2026-12-21T09:47:28.865Z",
   "films": [
     {
       "id": 227,
@@ -386,7 +386,8 @@
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2130",
           "tags": [
-            "4K"
+            "4K",
+            "LastChance"
           ]
         }
       ]
@@ -554,7 +555,9 @@
           "label": "8:30 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2086",
-          "tags": []
+          "tags": [
+            "LastChance"
+          ]
         }
       ]
     },
@@ -677,9 +680,7 @@
           "label": "4:30 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2173",
-          "tags": [
-            "LastChance"
-          ]
+          "tags": []
         },
         {
           "date": "2026-12-27",
@@ -687,7 +688,9 @@
           "label": "8:30 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2298",
-          "tags": []
+          "tags": [
+            "LastChance"
+          ]
         }
       ]
     },
@@ -901,7 +904,8 @@
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2126",
           "tags": [
-            "4K"
+            "4K",
+            "LastChance"
           ]
         }
       ]
@@ -932,7 +936,9 @@
           "label": "5:30 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2076",
-          "tags": []
+          "tags": [
+            "LastChance"
+          ]
         }
       ]
     },
@@ -972,7 +978,8 @@
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2134",
           "tags": [
-            "4K"
+            "4K",
+            "LastChance"
           ]
         }
       ]
