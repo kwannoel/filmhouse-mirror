@@ -1,270 +1,7 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-12-23T07:24:54.306Z",
+  "scrapedAt": "2026-12-23T15:09:21.230Z",
   "films": [
-    {
-      "id": 238,
-      "slug": "all-of-a-sudden",
-      "title": "All of a Sudden",
-      "url": "https://filmhouse.sg/film/238/all-of-a-sudden",
-      "poster": "https://cdn.taposapp.com/poster/600x900/7E2YtV8CD6mZqQmUKkTVsBUwWeQf2BGdoGvPiRl09pI.jpg",
-      "year": null,
-      "runtime": "196mins",
-      "rating": "PG",
-      "genre": "Drama",
-      "directors": [
-        "Ryusuke Hamaguchi"
-      ],
-      "cast": [
-        "Virginie Efira",
-        "Tao Okamoto",
-        "Kyōzō Nagatsuka"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-23",
-          "time": "16:00",
-          "label": "4:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2261",
-          "tags": []
-        },
-        {
-          "date": "2026-12-24",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2291",
-          "tags": []
-        },
-        {
-          "date": "2026-12-25",
-          "time": "13:00",
-          "label": "1:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2293",
-          "tags": []
-        },
-        {
-          "date": "2026-12-26",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2294",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 273,
-      "slug": "evil-does-not-exist",
-      "title": "Evil Does Not Exist",
-      "url": "https://filmhouse.sg/film/273/evil-does-not-exist",
-      "poster": "https://cdn.taposapp.com/poster/600x900/KdprNDYOdBrHjnVvj7fTqZy-qHtwB2YuArRhbJGUO5M.jpg",
-      "year": null,
-      "runtime": "106mins",
-      "rating": "PG",
-      "genre": "Drama",
-      "directors": [
-        "Ryusuke Hamaguchi"
-      ],
-      "cast": [
-        "Hitoshi Omika",
-        "Ryo Nishikawa",
-        "Ryuji Kosaka"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-23",
-          "time": "16:20",
-          "label": "4:20 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2260",
-          "tags": []
-        },
-        {
-          "date": "2026-12-26",
-          "time": "14:30",
-          "label": "2:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2174",
-          "tags": [
-            "LastChance"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 227,
-      "slug": "look-back",
-      "title": "Look Back",
-      "url": "https://filmhouse.sg/film/227/look-back",
-      "poster": "https://cdn.taposapp.com/poster/600x900/YejRB0CCIF89tsPfjS4Z3ei643tMVpgm8Bhd-yNspCA.jpg",
-      "year": "2026",
-      "runtime": "100mins",
-      "rating": "PG",
-      "genre": "Drama",
-      "directors": [
-        "Hirokazu Kore-eda"
-      ],
-      "cast": [
-        "Natsuki Deguchi",
-        "Aju Makita",
-        "Fuuri Nanase"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-23",
-          "time": "17:00",
-          "label": "5:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2262",
-          "tags": []
-        },
-        {
-          "date": "2026-12-27",
-          "time": "17:00",
-          "label": "5:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2297",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 268,
-      "slug": "the-lord-of-the-rings-the-two-towers",
-      "title": "The Lord of the Rings: The Two Towers",
-      "url": "https://filmhouse.sg/film/268/the-lord-of-the-rings-the-two-towers",
-      "poster": "https://cdn.taposapp.com/poster/600x900/V6cUrjeytVRjenu5Yx4tPHKLNuHmnbrSGWQV7CQccMI.jpg",
-      "year": null,
-      "runtime": "179mins",
-      "rating": "PG",
-      "genre": "Action/Adventure",
-      "directors": [
-        "Peter Jackson"
-      ],
-      "cast": [
-        "Elijah Wood",
-        "Ian McKellen",
-        "Viggo Mortensen"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-23",
-          "time": "19:00",
-          "label": "7:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2129",
-          "tags": [
-            "4K"
-          ]
-        },
-        {
-          "date": "2026-12-26",
-          "time": "15:40",
-          "label": "3:40 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2130",
-          "tags": [
-            "4K",
-            "LastChance"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 250,
-      "slug": "nausica-of-the-valley-of-the-wind",
-      "title": "Nausicaä of the Valley of the Wind",
-      "url": "https://filmhouse.sg/film/250/nausica-of-the-valley-of-the-wind",
-      "poster": "https://cdn.taposapp.com/poster/600x900/33MK6Ne1oREIrgiEEguFS8efPs2A3innIXuTDo8fajA.jpg",
-      "year": null,
-      "runtime": "117mins",
-      "rating": "PG",
-      "genre": "Animation",
-      "directors": [
-        "Hayao Miyazaki"
-      ],
-      "cast": [
-        "Sumi Shimamoto",
-        "Ichiro Nagai",
-        "Gorō Naya"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-23",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2122",
-          "tags": []
-        },
-        {
-          "date": "2026-12-26",
-          "time": "16:30",
-          "label": "4:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2266",
-          "tags": []
-        },
-        {
-          "date": "2026-12-27",
-          "time": "13:30",
-          "label": "1:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2123",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 232,
-      "slug": "amlie-25th-anniversary",
-      "title": "Amélie (25th Anniversary)",
-      "url": "https://filmhouse.sg/film/232/amlie-25th-anniversary",
-      "poster": "https://cdn.taposapp.com/poster/600x900/2skZm3Mts3h_uelrna7y5OwWNVidQ2t_-qIQbXlbFPw.jpg",
-      "year": "2001",
-      "runtime": "122mins",
-      "rating": "M18",
-      "genre": "Drama",
-      "directors": [
-        "Jean-Pierre Jeunet"
-      ],
-      "cast": [
-        "Audrey Tautou",
-        "Mathieu Kassovitz",
-        "Rufus"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-23",
-          "time": "20:00",
-          "label": "8:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2186",
-          "tags": []
-        },
-        {
-          "date": "2026-12-27",
-          "time": "13:50",
-          "label": "1:50 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2188",
-          "tags": []
-        },
-        {
-          "date": "2027-01-02",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2187",
-          "tags": [
-            "LastChance"
-          ]
-        }
-      ]
-    },
     {
       "id": 220,
       "slug": "fjord",
@@ -373,6 +110,51 @@
           "label": "1:10 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2237",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": 238,
+      "slug": "all-of-a-sudden",
+      "title": "All of a Sudden",
+      "url": "https://filmhouse.sg/film/238/all-of-a-sudden",
+      "poster": "https://cdn.taposapp.com/poster/600x900/7E2YtV8CD6mZqQmUKkTVsBUwWeQf2BGdoGvPiRl09pI.jpg",
+      "year": null,
+      "runtime": "196mins",
+      "rating": "PG",
+      "genre": "Drama",
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "cast": [
+        "Virginie Efira",
+        "Tao Okamoto",
+        "Kyōzō Nagatsuka"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-24",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2291",
+          "tags": []
+        },
+        {
+          "date": "2026-12-25",
+          "time": "13:00",
+          "label": "1:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2293",
+          "tags": []
+        },
+        {
+          "date": "2026-12-26",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2294",
           "tags": []
         }
       ]
@@ -795,6 +577,106 @@
       ]
     },
     {
+      "id": 273,
+      "slug": "evil-does-not-exist",
+      "title": "Evil Does Not Exist",
+      "url": "https://filmhouse.sg/film/273/evil-does-not-exist",
+      "poster": "https://cdn.taposapp.com/poster/600x900/KdprNDYOdBrHjnVvj7fTqZy-qHtwB2YuArRhbJGUO5M.jpg",
+      "year": null,
+      "runtime": "106mins",
+      "rating": "PG",
+      "genre": "Drama",
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "cast": [
+        "Hitoshi Omika",
+        "Ryo Nishikawa",
+        "Ryuji Kosaka"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-26",
+          "time": "14:30",
+          "label": "2:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2174",
+          "tags": [
+            "LastChance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 268,
+      "slug": "the-lord-of-the-rings-the-two-towers",
+      "title": "The Lord of the Rings: The Two Towers",
+      "url": "https://filmhouse.sg/film/268/the-lord-of-the-rings-the-two-towers",
+      "poster": "https://cdn.taposapp.com/poster/600x900/V6cUrjeytVRjenu5Yx4tPHKLNuHmnbrSGWQV7CQccMI.jpg",
+      "year": null,
+      "runtime": "179mins",
+      "rating": "PG",
+      "genre": "Action/Adventure",
+      "directors": [
+        "Peter Jackson"
+      ],
+      "cast": [
+        "Elijah Wood",
+        "Ian McKellen",
+        "Viggo Mortensen"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-26",
+          "time": "15:40",
+          "label": "3:40 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2130",
+          "tags": [
+            "4K",
+            "LastChance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 250,
+      "slug": "nausica-of-the-valley-of-the-wind",
+      "title": "Nausicaä of the Valley of the Wind",
+      "url": "https://filmhouse.sg/film/250/nausica-of-the-valley-of-the-wind",
+      "poster": "https://cdn.taposapp.com/poster/600x900/33MK6Ne1oREIrgiEEguFS8efPs2A3innIXuTDo8fajA.jpg",
+      "year": null,
+      "runtime": "117mins",
+      "rating": "PG",
+      "genre": "Animation",
+      "directors": [
+        "Hayao Miyazaki"
+      ],
+      "cast": [
+        "Sumi Shimamoto",
+        "Ichiro Nagai",
+        "Gorō Naya"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-26",
+          "time": "16:30",
+          "label": "4:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2266",
+          "tags": []
+        },
+        {
+          "date": "2026-12-27",
+          "time": "13:30",
+          "label": "1:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2123",
+          "tags": []
+        }
+      ]
+    },
+    {
       "id": 246,
       "slug": "national-theatre-live-inter-alia",
       "title": "National Theatre Live: Inter Alia",
@@ -865,6 +747,74 @@
             "4K",
             "LastChance"
           ]
+        }
+      ]
+    },
+    {
+      "id": 232,
+      "slug": "amlie-25th-anniversary",
+      "title": "Amélie (25th Anniversary)",
+      "url": "https://filmhouse.sg/film/232/amlie-25th-anniversary",
+      "poster": "https://cdn.taposapp.com/poster/600x900/2skZm3Mts3h_uelrna7y5OwWNVidQ2t_-qIQbXlbFPw.jpg",
+      "year": "2001",
+      "runtime": "122mins",
+      "rating": "M18",
+      "genre": "Drama",
+      "directors": [
+        "Jean-Pierre Jeunet"
+      ],
+      "cast": [
+        "Audrey Tautou",
+        "Mathieu Kassovitz",
+        "Rufus"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-27",
+          "time": "13:50",
+          "label": "1:50 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2188",
+          "tags": []
+        },
+        {
+          "date": "2027-01-02",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2187",
+          "tags": [
+            "LastChance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 227,
+      "slug": "look-back",
+      "title": "Look Back",
+      "url": "https://filmhouse.sg/film/227/look-back",
+      "poster": "https://cdn.taposapp.com/poster/600x900/YejRB0CCIF89tsPfjS4Z3ei643tMVpgm8Bhd-yNspCA.jpg",
+      "year": "2026",
+      "runtime": "100mins",
+      "rating": "PG",
+      "genre": "Drama",
+      "directors": [
+        "Hirokazu Kore-eda"
+      ],
+      "cast": [
+        "Natsuki Deguchi",
+        "Aju Makita",
+        "Fuuri Nanase"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-27",
+          "time": "17:00",
+          "label": "5:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2297",
+          "tags": []
         }
       ]
     },
@@ -1235,6 +1185,67 @@
       ]
     },
     {
+      "id": 280,
+      "slug": "blade-runner-2049",
+      "title": "Blade Runner 2049",
+      "url": "https://filmhouse.sg/film/280/blade-runner-2049",
+      "poster": "https://cdn.taposapp.com/poster/600x900/3nLq9Z_TMVLiTvJV-0bRkmHRPwoZg59IKWV5QeL0GP4.jpg",
+      "year": null,
+      "runtime": "164mins",
+      "rating": "M18",
+      "genre": "Sci-Fi/Fantasy",
+      "directors": [
+        "Denis Villeneuve"
+      ],
+      "cast": [
+        "Ryan Gosling",
+        "Harrison Ford",
+        "Ana de Armas"
+      ],
+      "showings": [
+        {
+          "date": "2027-01-09",
+          "time": "13:00",
+          "label": "1:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2332",
+          "tags": [
+            "4K"
+          ]
+        },
+        {
+          "date": "2027-01-12",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2333",
+          "tags": [
+            "4K"
+          ]
+        },
+        {
+          "date": "2027-01-17",
+          "time": "16:50",
+          "label": "4:50 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2334",
+          "tags": [
+            "4K"
+          ]
+        },
+        {
+          "date": "2027-01-24",
+          "time": "16:50",
+          "label": "4:50 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2335",
+          "tags": [
+            "4K"
+          ]
+        }
+      ]
+    },
+    {
       "id": 276,
       "slug": "the-matrix",
       "title": "The Matrix",
@@ -1375,47 +1386,6 @@
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2317",
           "tags": []
-        }
-      ]
-    },
-    {
-      "id": 280,
-      "slug": "blade-runner-2049",
-      "title": "Blade Runner 2049",
-      "url": "https://filmhouse.sg/film/280/blade-runner-2049",
-      "poster": "https://cdn.taposapp.com/poster/600x900/3nLq9Z_TMVLiTvJV-0bRkmHRPwoZg59IKWV5QeL0GP4.jpg",
-      "year": null,
-      "runtime": "164mins",
-      "rating": "M18",
-      "genre": "Sci-Fi/Fantasy",
-      "directors": [
-        "Denis Villeneuve"
-      ],
-      "cast": [
-        "Ryan Gosling",
-        "Harrison Ford",
-        "Ana de Armas"
-      ],
-      "showings": [
-        {
-          "date": "2027-01-17",
-          "time": "16:50",
-          "label": "4:50 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2334",
-          "tags": [
-            "4K"
-          ]
-        },
-        {
-          "date": "2027-01-24",
-          "time": "16:50",
-          "label": "4:50 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2335",
-          "tags": [
-            "4K"
-          ]
         }
       ]
     },
