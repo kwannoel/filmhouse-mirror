@@ -1,119 +1,7 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-12-24T07:20:30.864Z",
+  "scrapedAt": "2026-12-24T14:58:21.272Z",
   "films": [
-    {
-      "id": 220,
-      "slug": "fjord",
-      "title": "Fjord",
-      "url": "https://filmhouse.sg/film/220/fjord",
-      "poster": "https://cdn.taposapp.com/poster/600x900/z_tZnLzzvZlceIGAaOPw8sHLkLVZ9-97o0JDSJj_L7M.jpg",
-      "year": "2026",
-      "runtime": "146mins",
-      "rating": "NC16",
-      "genre": "Drama",
-      "directors": [
-        "Cristian Mungiu"
-      ],
-      "cast": [
-        "Sebastian Stan",
-        "Renate Reinsve",
-        "Lisa Carlehed"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-24",
-          "time": "16:30",
-          "label": "4:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2290",
-          "tags": []
-        },
-        {
-          "date": "2026-12-27",
-          "time": "16:30",
-          "label": "4:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2295",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 195,
-      "slug": "the-violinist",
-      "title": "The Violinist",
-      "url": "https://filmhouse.sg/film/195/the-violinist",
-      "poster": "https://cdn.taposapp.com/poster/600x900/hizkErfZRQpX5NXDgNGg2AHiHLBEjN_oVmG8oxoUKWU.jpg",
-      "year": "2026",
-      "runtime": "114mins",
-      "rating": "PG",
-      "genre": "Animation",
-      "directors": [
-        "Ervin Han",
-        "Raúl García"
-      ],
-      "cast": [
-        "Tan Kheng Hua",
-        "Kazuya Tanabe",
-        "Adrian Pang"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-24",
-          "time": "16:50",
-          "label": "4:50 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2289",
-          "tags": []
-        },
-        {
-          "date": "2027-01-03",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2239",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 247,
-      "slug": "ah-girl",
-      "title": "Ah Girl",
-      "url": "https://filmhouse.sg/film/247/ah-girl",
-      "poster": "https://cdn.taposapp.com/poster/600x900/6g27gyNEo-e2vxYCuvVn9EFBqGPuQr6Cxh6mC5oN0Po.jpg",
-      "year": "2026",
-      "runtime": "99mins",
-      "rating": "PG13",
-      "genre": "Drama",
-      "directors": [
-        "Ang Geck Geck"
-      ],
-      "cast": [
-        "Xuan Jing Ong",
-        "Sydney Wong",
-        "Carrie Wong"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-24",
-          "time": "17:30",
-          "label": "5:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2288",
-          "tags": []
-        },
-        {
-          "date": "2027-01-03",
-          "time": "13:10",
-          "label": "1:10 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2237",
-          "tags": []
-        }
-      ]
-    },
     {
       "id": 238,
       "slug": "all-of-a-sudden",
@@ -134,14 +22,6 @@
       ],
       "showings": [
         {
-          "date": "2026-12-24",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2291",
-          "tags": []
-        },
-        {
           "date": "2026-12-25",
           "time": "13:00",
           "label": "1:00 pm",
@@ -156,84 +36,24 @@
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2294",
           "tags": []
-        }
-      ]
-    },
-    {
-      "id": 258,
-      "slug": "little-women",
-      "title": "Little Women",
-      "url": "https://filmhouse.sg/film/258/little-women",
-      "poster": "https://cdn.taposapp.com/poster/600x900/QLLM5R2OdUSJfad_wlu_RCOQGw9_xdUo_5IMoIwlCH0.jpg",
-      "year": null,
-      "runtime": "135mins",
-      "rating": "PG",
-      "genre": "Drama",
-      "directors": [
-        "Greta Gerwig"
-      ],
-      "cast": [
-        "Saoirse Ronan",
-        "Emma Watson",
-        "Florence Pugh"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-24",
-          "time": "20:00",
-          "label": "8:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2085",
-          "tags": []
         },
         {
-          "date": "2026-12-26",
-          "time": "20:30",
-          "label": "8:30 pm",
+          "date": "2027-01-05",
+          "time": "19:30",
+          "label": "7:30 pm",
           "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2086",
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2345",
           "tags": [
-            "LastChance"
+            "4K"
           ]
-        }
-      ]
-    },
-    {
-      "id": 260,
-      "slug": "tokyo-godfathers",
-      "title": "Tokyo Godfathers",
-      "url": "https://filmhouse.sg/film/260/tokyo-godfathers",
-      "poster": "https://cdn.taposapp.com/poster/600x900/1dpCdlHn9kgfbIqsyx7tQhNR7xGBimZpzQEv7pUOSLU.jpg",
-      "year": "2003",
-      "runtime": "92mins",
-      "rating": "PG",
-      "genre": "Animation",
-      "directors": [
-        "Satoshi Kon"
-      ],
-      "cast": [
-        "Aya Okamoto",
-        "Yoshiaki Umegaki",
-        "Tohru Emori"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-24",
-          "time": "20:30",
-          "label": "8:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2189",
-          "tags": []
         },
         {
-          "date": "2027-01-02",
-          "time": "16:30",
-          "label": "4:30 pm",
+          "date": "2027-01-06",
+          "time": "19:00",
+          "label": "7:00 pm",
           "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2190",
-          "tags": [
-            "LastChance"
-          ]
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2347",
+          "tags": []
         }
       ]
     },
@@ -263,6 +83,16 @@
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2292",
           "tags": []
+        },
+        {
+          "date": "2027-01-06",
+          "time": "17:00",
+          "label": "5:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2349",
+          "tags": [
+            "4K"
+          ]
         }
       ]
     },
@@ -385,6 +215,14 @@
           "label": "5:00 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2263",
+          "tags": []
+        },
+        {
+          "date": "2027-01-03",
+          "time": "20:00",
+          "label": "8:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2339",
           "tags": []
         }
       ]
@@ -673,6 +511,22 @@
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2123",
           "tags": []
+        },
+        {
+          "date": "2027-01-02",
+          "time": "13:30",
+          "label": "1:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2299",
+          "tags": []
+        },
+        {
+          "date": "2027-01-06",
+          "time": "16:00",
+          "label": "4:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2346",
+          "tags": []
         }
       ]
     },
@@ -751,6 +605,45 @@
       ]
     },
     {
+      "id": 258,
+      "slug": "little-women",
+      "title": "Little Women",
+      "url": "https://filmhouse.sg/film/258/little-women",
+      "poster": "https://cdn.taposapp.com/poster/600x900/QLLM5R2OdUSJfad_wlu_RCOQGw9_xdUo_5IMoIwlCH0.jpg",
+      "year": null,
+      "runtime": "135mins",
+      "rating": "PG",
+      "genre": "Drama",
+      "directors": [
+        "Greta Gerwig"
+      ],
+      "cast": [
+        "Saoirse Ronan",
+        "Emma Watson",
+        "Florence Pugh"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-26",
+          "time": "20:30",
+          "label": "8:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2086",
+          "tags": [
+            "LastChance"
+          ]
+        },
+        {
+          "date": "2027-01-05",
+          "time": "20:30",
+          "label": "8:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2342",
+          "tags": []
+        }
+      ]
+    },
+    {
       "id": 232,
       "slug": "amlie-25th-anniversary",
       "title": "Amélie (25th Anniversary)",
@@ -790,6 +683,43 @@
       ]
     },
     {
+      "id": 220,
+      "slug": "fjord",
+      "title": "Fjord",
+      "url": "https://filmhouse.sg/film/220/fjord",
+      "poster": "https://cdn.taposapp.com/poster/600x900/z_tZnLzzvZlceIGAaOPw8sHLkLVZ9-97o0JDSJj_L7M.jpg",
+      "year": "2026",
+      "runtime": "146mins",
+      "rating": "NC16",
+      "genre": "Drama",
+      "directors": [
+        "Cristian Mungiu"
+      ],
+      "cast": [
+        "Sebastian Stan",
+        "Renate Reinsve",
+        "Lisa Carlehed"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-27",
+          "time": "16:30",
+          "label": "4:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2295",
+          "tags": []
+        },
+        {
+          "date": "2027-01-02",
+          "time": "20:15",
+          "label": "8:15 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2338",
+          "tags": []
+        }
+      ]
+    },
+    {
       "id": 227,
       "slug": "look-back",
       "title": "Look Back",
@@ -815,6 +745,24 @@
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2297",
           "tags": []
+        },
+        {
+          "date": "2027-01-03",
+          "time": "20:30",
+          "label": "8:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2340",
+          "tags": []
+        },
+        {
+          "date": "2027-01-05",
+          "time": "16:30",
+          "label": "4:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2344",
+          "tags": [
+            "4K"
+          ]
         }
       ]
     },
@@ -934,6 +882,37 @@
       ]
     },
     {
+      "id": 260,
+      "slug": "tokyo-godfathers",
+      "title": "Tokyo Godfathers",
+      "url": "https://filmhouse.sg/film/260/tokyo-godfathers",
+      "poster": "https://cdn.taposapp.com/poster/600x900/1dpCdlHn9kgfbIqsyx7tQhNR7xGBimZpzQEv7pUOSLU.jpg",
+      "year": "2003",
+      "runtime": "92mins",
+      "rating": "PG",
+      "genre": "Animation",
+      "directors": [
+        "Satoshi Kon"
+      ],
+      "cast": [
+        "Aya Okamoto",
+        "Yoshiaki Umegaki",
+        "Tohru Emori"
+      ],
+      "showings": [
+        {
+          "date": "2027-01-02",
+          "time": "16:30",
+          "label": "4:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2190",
+          "tags": [
+            "LastChance"
+          ]
+        }
+      ]
+    },
+    {
       "id": 239,
       "slug": "minotaur",
       "title": "Minotaur",
@@ -982,6 +961,43 @@
           "label": "7:30 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2275",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": 247,
+      "slug": "ah-girl",
+      "title": "Ah Girl",
+      "url": "https://filmhouse.sg/film/247/ah-girl",
+      "poster": "https://cdn.taposapp.com/poster/600x900/6g27gyNEo-e2vxYCuvVn9EFBqGPuQr6Cxh6mC5oN0Po.jpg",
+      "year": "2026",
+      "runtime": "99mins",
+      "rating": "PG13",
+      "genre": "Drama",
+      "directors": [
+        "Ang Geck Geck"
+      ],
+      "cast": [
+        "Xuan Jing Ong",
+        "Sydney Wong",
+        "Carrie Wong"
+      ],
+      "showings": [
+        {
+          "date": "2027-01-03",
+          "time": "13:10",
+          "label": "1:10 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2237",
+          "tags": []
+        },
+        {
+          "date": "2027-01-05",
+          "time": "17:00",
+          "label": "5:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2343",
           "tags": []
         }
       ]
@@ -1084,6 +1100,52 @@
           "label": "4:00 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2238",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": 195,
+      "slug": "the-violinist",
+      "title": "The Violinist",
+      "url": "https://filmhouse.sg/film/195/the-violinist",
+      "poster": "https://cdn.taposapp.com/poster/600x900/hizkErfZRQpX5NXDgNGg2AHiHLBEjN_oVmG8oxoUKWU.jpg",
+      "year": "2026",
+      "runtime": "114mins",
+      "rating": "PG",
+      "genre": "Animation",
+      "directors": [
+        "Ervin Han",
+        "Raúl García"
+      ],
+      "cast": [
+        "Tan Kheng Hua",
+        "Kazuya Tanabe",
+        "Adrian Pang"
+      ],
+      "showings": [
+        {
+          "date": "2027-01-03",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2239",
+          "tags": []
+        },
+        {
+          "date": "2027-01-05",
+          "time": "17:30",
+          "label": "5:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2341",
+          "tags": []
+        },
+        {
+          "date": "2027-01-06",
+          "time": "16:30",
+          "label": "4:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2348",
           "tags": []
         }
       ]
