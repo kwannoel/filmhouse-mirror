@@ -1,6 +1,6 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-12-23T15:09:21.230Z",
+  "scrapedAt": "2026-12-24T07:20:30.864Z",
   "films": [
     {
       "id": 220,
@@ -630,8 +630,8 @@
           "date": "2026-12-26",
           "time": "15:40",
           "label": "3:40 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2130",
+          "soldOut": true,
+          "bookUrl": null,
           "tags": [
             "4K",
             "LastChance"
