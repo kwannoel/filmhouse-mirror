@@ -1,156 +1,7 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-12-24T14:58:21.272Z",
+  "scrapedAt": "2026-12-25T07:06:37.829Z",
   "films": [
-    {
-      "id": 238,
-      "slug": "all-of-a-sudden",
-      "title": "All of a Sudden",
-      "url": "https://filmhouse.sg/film/238/all-of-a-sudden",
-      "poster": "https://cdn.taposapp.com/poster/600x900/7E2YtV8CD6mZqQmUKkTVsBUwWeQf2BGdoGvPiRl09pI.jpg",
-      "year": null,
-      "runtime": "196mins",
-      "rating": "PG",
-      "genre": "Drama",
-      "directors": [
-        "Ryusuke Hamaguchi"
-      ],
-      "cast": [
-        "Virginie Efira",
-        "Tao Okamoto",
-        "Kyōzō Nagatsuka"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-25",
-          "time": "13:00",
-          "label": "1:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2293",
-          "tags": []
-        },
-        {
-          "date": "2026-12-26",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2294",
-          "tags": []
-        },
-        {
-          "date": "2027-01-05",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2345",
-          "tags": [
-            "4K"
-          ]
-        },
-        {
-          "date": "2027-01-06",
-          "time": "19:00",
-          "label": "7:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2347",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 236,
-      "slug": "wildwood",
-      "title": "Wildwood",
-      "url": "https://filmhouse.sg/film/236/wildwood",
-      "poster": "https://cdn.taposapp.com/poster/600x900/f2RERlbD8YWOWDeLbRlltRHC0DtWohaPf0H4lZw8idc.jpg",
-      "year": "2026",
-      "runtime": "130mins",
-      "rating": "PG13",
-      "genre": "Animation",
-      "directors": [
-        "Travis Knight"
-      ],
-      "cast": [
-        "Peyton Elizabeth Lee",
-        "Jacob Tremblay",
-        "Carey Mulligan"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-25",
-          "time": "13:30",
-          "label": "1:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2292",
-          "tags": []
-        },
-        {
-          "date": "2027-01-06",
-          "time": "17:00",
-          "label": "5:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2349",
-          "tags": [
-            "4K"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 255,
-      "slug": "merry-christmas-mr-lawrence",
-      "title": "Merry Christmas, Mr. Lawrence",
-      "url": "https://filmhouse.sg/film/255/merry-christmas-mr-lawrence",
-      "poster": "https://cdn.taposapp.com/poster/600x900/LDgEZcecRVfNZI67FqZtCSKVPADlEsertBip6p2l2DY.jpg",
-      "year": null,
-      "runtime": "124mins",
-      "rating": "PG13",
-      "genre": "Drama",
-      "directors": [
-        "Nagisa Ōshima"
-      ],
-      "cast": [
-        "David Bowie",
-        "Tom Conti",
-        "Ryuichi Sakamoto"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-25",
-          "time": "14:30",
-          "label": "2:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2089",
-          "tags": []
-        },
-        {
-          "date": "2027-01-02",
-          "time": "14:30",
-          "label": "2:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2267",
-          "tags": []
-        },
-        {
-          "date": "2027-01-10",
-          "time": "13:30",
-          "label": "1:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2268",
-          "tags": []
-        },
-        {
-          "date": "2027-01-20",
-          "time": "20:00",
-          "label": "8:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2269",
-          "tags": [
-            "LastChance"
-          ]
-        }
-      ]
-    },
     {
       "id": 272,
       "slug": "wheel-of-fortune-and-fantasy",
@@ -563,6 +414,53 @@
       ]
     },
     {
+      "id": 238,
+      "slug": "all-of-a-sudden",
+      "title": "All of a Sudden",
+      "url": "https://filmhouse.sg/film/238/all-of-a-sudden",
+      "poster": "https://cdn.taposapp.com/poster/600x900/7E2YtV8CD6mZqQmUKkTVsBUwWeQf2BGdoGvPiRl09pI.jpg",
+      "year": null,
+      "runtime": "196mins",
+      "rating": "PG",
+      "genre": "Drama",
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "cast": [
+        "Virginie Efira",
+        "Tao Okamoto",
+        "Kyōzō Nagatsuka"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-26",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2294",
+          "tags": []
+        },
+        {
+          "date": "2027-01-05",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2345",
+          "tags": [
+            "4K"
+          ]
+        },
+        {
+          "date": "2027-01-06",
+          "time": "19:00",
+          "label": "7:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2347",
+          "tags": []
+        }
+      ]
+    },
+    {
       "id": 269,
       "slug": "the-lord-of-the-rings-the-return-of-the-king",
       "title": "The Lord of the Rings: The Return of the King",
@@ -882,6 +780,53 @@
       ]
     },
     {
+      "id": 255,
+      "slug": "merry-christmas-mr-lawrence",
+      "title": "Merry Christmas, Mr. Lawrence",
+      "url": "https://filmhouse.sg/film/255/merry-christmas-mr-lawrence",
+      "poster": "https://cdn.taposapp.com/poster/600x900/LDgEZcecRVfNZI67FqZtCSKVPADlEsertBip6p2l2DY.jpg",
+      "year": null,
+      "runtime": "124mins",
+      "rating": "PG13",
+      "genre": "Drama",
+      "directors": [
+        "Nagisa Ōshima"
+      ],
+      "cast": [
+        "David Bowie",
+        "Tom Conti",
+        "Ryuichi Sakamoto"
+      ],
+      "showings": [
+        {
+          "date": "2027-01-02",
+          "time": "14:30",
+          "label": "2:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2267",
+          "tags": []
+        },
+        {
+          "date": "2027-01-10",
+          "time": "13:30",
+          "label": "1:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2268",
+          "tags": []
+        },
+        {
+          "date": "2027-01-20",
+          "time": "20:00",
+          "label": "8:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2269",
+          "tags": [
+            "LastChance"
+          ]
+        }
+      ]
+    },
+    {
       "id": 260,
       "slug": "tokyo-godfathers",
       "title": "Tokyo Godfathers",
@@ -1147,6 +1092,37 @@
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2348",
           "tags": []
+        }
+      ]
+    },
+    {
+      "id": 236,
+      "slug": "wildwood",
+      "title": "Wildwood",
+      "url": "https://filmhouse.sg/film/236/wildwood",
+      "poster": "https://cdn.taposapp.com/poster/600x900/f2RERlbD8YWOWDeLbRlltRHC0DtWohaPf0H4lZw8idc.jpg",
+      "year": "2026",
+      "runtime": "130mins",
+      "rating": "PG13",
+      "genre": "Animation",
+      "directors": [
+        "Travis Knight"
+      ],
+      "cast": [
+        "Peyton Elizabeth Lee",
+        "Jacob Tremblay",
+        "Carey Mulligan"
+      ],
+      "showings": [
+        {
+          "date": "2027-01-06",
+          "time": "17:00",
+          "label": "5:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2349",
+          "tags": [
+            "4K"
+          ]
         }
       ]
     },
