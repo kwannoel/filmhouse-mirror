@@ -1,238 +1,7 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-12-25T07:06:37.829Z",
+  "scrapedAt": "2026-12-25T14:44:05.667Z",
   "films": [
-    {
-      "id": 272,
-      "slug": "wheel-of-fortune-and-fantasy",
-      "title": "Wheel of Fortune and Fantasy",
-      "url": "https://filmhouse.sg/film/272/wheel-of-fortune-and-fantasy",
-      "poster": "https://cdn.taposapp.com/poster/600x900/6XcFaznM9GNKBKHmTCSiIkztT7PbEQHDKmm89M8TjTw.jpg",
-      "year": null,
-      "runtime": "121mins",
-      "rating": "M18",
-      "genre": "Drama",
-      "directors": [
-        "Ryusuke Hamaguchi"
-      ],
-      "cast": [
-        "Kotone Furukawa",
-        "Ayumu Nakajima",
-        "Hyunri"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-25",
-          "time": "16:30",
-          "label": "4:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2173",
-          "tags": []
-        },
-        {
-          "date": "2026-12-27",
-          "time": "20:30",
-          "label": "8:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2298",
-          "tags": [
-            "LastChance"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 85,
-      "slug": "la-la-land-10th-anniversary",
-      "title": "La La Land (10th Anniversary)",
-      "url": "https://filmhouse.sg/film/85/la-la-land-10th-anniversary",
-      "poster": "https://cdn.taposapp.com/poster/600x900/8KqeC357tt7n1t_tLUjlUQy_-E-Q-iR2l0eGfpeIeeQ.jpg",
-      "year": "2016",
-      "runtime": "129mins",
-      "rating": "PG13",
-      "genre": "Musical",
-      "directors": [
-        "Damien Chazelle"
-      ],
-      "cast": [
-        "Ryan Gosling",
-        "Emma Stone",
-        "John Legend"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-25",
-          "time": "17:00",
-          "label": "5:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2263",
-          "tags": []
-        },
-        {
-          "date": "2027-01-03",
-          "time": "20:00",
-          "label": "8:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2339",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 212,
-      "slug": "love-letter-4k-restoration",
-      "title": "Love Letter (4K Restoration)",
-      "url": "https://filmhouse.sg/film/212/love-letter-4k-restoration",
-      "poster": "https://cdn.taposapp.com/poster/600x900/msjFPL-hD0X10ORGJJfcBfkg73s-5_W-wWQk4kDLB0E.jpg",
-      "year": "1995",
-      "runtime": "117mins",
-      "rating": "PG",
-      "genre": "Romance/Drama",
-      "directors": [
-        "Shunji Iwai"
-      ],
-      "cast": [
-        "Miho Nakayama",
-        "Etsushi Toyokawa",
-        "Miki Sakai"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-25",
-          "time": "17:30",
-          "label": "5:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2184",
-          "tags": [
-            "4K",
-            "LastChance"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 254,
-      "slug": "paprika",
-      "title": "Paprika",
-      "url": "https://filmhouse.sg/film/254/paprika",
-      "poster": "https://cdn.taposapp.com/poster/600x900/kQmsEYLLgcJMbDif2Mv5EuGIRoqLOfa4oqJxnud3_ms.jpg",
-      "year": null,
-      "runtime": "90mins",
-      "rating": "NC16",
-      "genre": "Animation",
-      "directors": [
-        "Satoshi Kon"
-      ],
-      "cast": [
-        "Megumi Hayashibara",
-        "Tohru Emori",
-        "Katsunosuke Hori"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-25",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2264",
-          "tags": []
-        },
-        {
-          "date": "2026-12-26",
-          "time": "13:30",
-          "label": "1:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2265",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 259,
-      "slug": "die-hard",
-      "title": "Die Hard",
-      "url": "https://filmhouse.sg/film/259/die-hard",
-      "poster": "https://cdn.taposapp.com/poster/600x900/08JlbDuazeF6AuCF4dcVIEuYpLvKzCvh627JAI4yGqw.jpg",
-      "year": null,
-      "runtime": "132mins",
-      "rating": "M18",
-      "genre": "Action",
-      "directors": [
-        "John McTiernan"
-      ],
-      "cast": [
-        "Bruce Willis",
-        "Alan Rickman",
-        "Alexander Godunov"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-25",
-          "time": "20:00",
-          "label": "8:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2073",
-          "tags": [
-            "LastChance"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 256,
-      "slug": "carol",
-      "title": "Carol",
-      "url": "https://filmhouse.sg/film/256/carol",
-      "poster": "https://cdn.taposapp.com/poster/600x900/QpHWDZcD43EqIsKWqvc87DhhhITvjJqk-YFm1bNdWZk.jpg",
-      "year": null,
-      "runtime": "118mins",
-      "rating": "R21",
-      "genre": "Drama",
-      "directors": [
-        "Todd Haynes"
-      ],
-      "cast": [
-        "Cate Blanchett",
-        "Rooney Mara",
-        "Kyle Chandler"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-25",
-          "time": "20:30",
-          "label": "8:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2070",
-          "tags": []
-        },
-        {
-          "date": "2026-12-27",
-          "time": "17:30",
-          "label": "5:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2071",
-          "tags": []
-        },
-        {
-          "date": "2027-01-03",
-          "time": "14:30",
-          "label": "2:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2270",
-          "tags": []
-        },
-        {
-          "date": "2027-01-09",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2271",
-          "tags": [
-            "LastChance"
-          ]
-        }
-      ]
-    },
     {
       "id": 253,
       "slug": "the-lord-of-the-rings-the-fellowship-of-the-ring",
@@ -262,6 +31,35 @@
             "4K",
             "LastChance"
           ]
+        }
+      ]
+    },
+    {
+      "id": 254,
+      "slug": "paprika",
+      "title": "Paprika",
+      "url": "https://filmhouse.sg/film/254/paprika",
+      "poster": "https://cdn.taposapp.com/poster/600x900/kQmsEYLLgcJMbDif2Mv5EuGIRoqLOfa4oqJxnud3_ms.jpg",
+      "year": null,
+      "runtime": "90mins",
+      "rating": "NC16",
+      "genre": "Animation",
+      "directors": [
+        "Satoshi Kon"
+      ],
+      "cast": [
+        "Megumi Hayashibara",
+        "Tohru Emori",
+        "Katsunosuke Hori"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-26",
+          "time": "13:30",
+          "label": "1:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2265",
+          "tags": []
         }
       ]
     },
@@ -665,6 +463,53 @@
       ]
     },
     {
+      "id": 256,
+      "slug": "carol",
+      "title": "Carol",
+      "url": "https://filmhouse.sg/film/256/carol",
+      "poster": "https://cdn.taposapp.com/poster/600x900/QpHWDZcD43EqIsKWqvc87DhhhITvjJqk-YFm1bNdWZk.jpg",
+      "year": null,
+      "runtime": "118mins",
+      "rating": "R21",
+      "genre": "Drama",
+      "directors": [
+        "Todd Haynes"
+      ],
+      "cast": [
+        "Cate Blanchett",
+        "Rooney Mara",
+        "Kyle Chandler"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-27",
+          "time": "17:30",
+          "label": "5:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2071",
+          "tags": []
+        },
+        {
+          "date": "2027-01-03",
+          "time": "14:30",
+          "label": "2:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2270",
+          "tags": []
+        },
+        {
+          "date": "2027-01-09",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2271",
+          "tags": [
+            "LastChance"
+          ]
+        }
+      ]
+    },
+    {
       "id": 271,
       "slug": "ryuichi-sakamoto-opus",
       "title": "Ryuichi Sakamoto | Opus",
@@ -725,6 +570,37 @@
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2296",
           "tags": []
+        }
+      ]
+    },
+    {
+      "id": 272,
+      "slug": "wheel-of-fortune-and-fantasy",
+      "title": "Wheel of Fortune and Fantasy",
+      "url": "https://filmhouse.sg/film/272/wheel-of-fortune-and-fantasy",
+      "poster": "https://cdn.taposapp.com/poster/600x900/6XcFaznM9GNKBKHmTCSiIkztT7PbEQHDKmm89M8TjTw.jpg",
+      "year": null,
+      "runtime": "121mins",
+      "rating": "M18",
+      "genre": "Drama",
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "cast": [
+        "Kotone Furukawa",
+        "Ayumu Nakajima",
+        "Hyunri"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-27",
+          "time": "20:30",
+          "label": "8:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2298",
+          "tags": [
+            "LastChance"
+          ]
         }
       ]
     },
@@ -1091,6 +967,35 @@
           "label": "4:30 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2348",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "slug": "la-la-land-10th-anniversary",
+      "title": "La La Land (10th Anniversary)",
+      "url": "https://filmhouse.sg/film/85/la-la-land-10th-anniversary",
+      "poster": "https://cdn.taposapp.com/poster/600x900/8KqeC357tt7n1t_tLUjlUQy_-E-Q-iR2l0eGfpeIeeQ.jpg",
+      "year": "2016",
+      "runtime": "129mins",
+      "rating": "PG13",
+      "genre": "Musical",
+      "directors": [
+        "Damien Chazelle"
+      ],
+      "cast": [
+        "Ryan Gosling",
+        "Emma Stone",
+        "John Legend"
+      ],
+      "showings": [
+        {
+          "date": "2027-01-03",
+          "time": "20:00",
+          "label": "8:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2339",
           "tags": []
         }
       ]
