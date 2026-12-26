@@ -1,46 +1,15 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-12-26T06:16:01.686Z",
+  "scrapedAt": "2026-12-26T13:28:19.244Z",
   "films": [
     {
-      "id": 273,
-      "slug": "evil-does-not-exist",
-      "title": "Evil Does Not Exist",
-      "url": "https://filmhouse.sg/film/273/evil-does-not-exist",
-      "poster": "https://cdn.taposapp.com/poster/600x900/KdprNDYOdBrHjnVvj7fTqZy-qHtwB2YuArRhbJGUO5M.jpg",
+      "id": 269,
+      "slug": "the-lord-of-the-rings-the-return-of-the-king",
+      "title": "The Lord of the Rings: The Return of the King",
+      "url": "https://filmhouse.sg/film/269/the-lord-of-the-rings-the-return-of-the-king",
+      "poster": "https://cdn.taposapp.com/poster/600x900/0ltULaIANRCxuwROtJhW8qsHIbTaQU1o4Zxxj0wnTz4.jpg",
       "year": null,
-      "runtime": "106mins",
-      "rating": "PG",
-      "genre": "Drama",
-      "directors": [
-        "Ryusuke Hamaguchi"
-      ],
-      "cast": [
-        "Hitoshi Omika",
-        "Ryo Nishikawa",
-        "Ryuji Kosaka"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-26",
-          "time": "14:30",
-          "label": "2:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2174",
-          "tags": [
-            "LastChance"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 268,
-      "slug": "the-lord-of-the-rings-the-two-towers",
-      "title": "The Lord of the Rings: The Two Towers",
-      "url": "https://filmhouse.sg/film/268/the-lord-of-the-rings-the-two-towers",
-      "poster": "https://cdn.taposapp.com/poster/600x900/V6cUrjeytVRjenu5Yx4tPHKLNuHmnbrSGWQV7CQccMI.jpg",
-      "year": null,
-      "runtime": "179mins",
+      "runtime": "201mins",
       "rating": "PG",
       "genre": "Action/Adventure",
       "directors": [
@@ -53,11 +22,11 @@
       ],
       "showings": [
         {
-          "date": "2026-12-26",
-          "time": "15:40",
-          "label": "3:40 pm",
-          "soldOut": true,
-          "bookUrl": null,
+          "date": "2026-12-27",
+          "time": "13:00",
+          "label": "1:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2134",
           "tags": [
             "4K",
             "LastChance"
@@ -85,14 +54,6 @@
       ],
       "showings": [
         {
-          "date": "2026-12-26",
-          "time": "16:30",
-          "label": "4:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2266",
-          "tags": []
-        },
-        {
           "date": "2026-12-27",
           "time": "13:30",
           "label": "1:30 pm",
@@ -114,166 +75,6 @@
           "label": "4:00 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2346",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 246,
-      "slug": "national-theatre-live-inter-alia",
-      "title": "National Theatre Live: Inter Alia",
-      "url": "https://filmhouse.sg/film/246/national-theatre-live-inter-alia",
-      "poster": "https://cdn.taposapp.com/poster/600x900/h77SjjHJlaFBuyxfZDESCUvTRh5xuYKEYm5HavF9p3E.jpg",
-      "year": null,
-      "runtime": "109mins",
-      "rating": "NC16",
-      "genre": "Drama",
-      "directors": [
-        "Justin Martin",
-        "Matthew Amos"
-      ],
-      "cast": [
-        "Rosamund Pike",
-        "Jamie Glover",
-        "Jasper Talbot"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-26",
-          "time": "17:30",
-          "label": "5:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2076",
-          "tags": [
-            "LastChance"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 238,
-      "slug": "all-of-a-sudden",
-      "title": "All of a Sudden",
-      "url": "https://filmhouse.sg/film/238/all-of-a-sudden",
-      "poster": "https://cdn.taposapp.com/poster/600x900/7E2YtV8CD6mZqQmUKkTVsBUwWeQf2BGdoGvPiRl09pI.jpg",
-      "year": null,
-      "runtime": "196mins",
-      "rating": "PG",
-      "genre": "Drama",
-      "directors": [
-        "Ryusuke Hamaguchi"
-      ],
-      "cast": [
-        "Virginie Efira",
-        "Tao Okamoto",
-        "Kyōzō Nagatsuka"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-26",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2294",
-          "tags": []
-        },
-        {
-          "date": "2027-01-05",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2345",
-          "tags": [
-            "4K"
-          ]
-        },
-        {
-          "date": "2027-01-06",
-          "time": "19:00",
-          "label": "7:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2347",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 269,
-      "slug": "the-lord-of-the-rings-the-return-of-the-king",
-      "title": "The Lord of the Rings: The Return of the King",
-      "url": "https://filmhouse.sg/film/269/the-lord-of-the-rings-the-return-of-the-king",
-      "poster": "https://cdn.taposapp.com/poster/600x900/0ltULaIANRCxuwROtJhW8qsHIbTaQU1o4Zxxj0wnTz4.jpg",
-      "year": null,
-      "runtime": "201mins",
-      "rating": "PG",
-      "genre": "Action/Adventure",
-      "directors": [
-        "Peter Jackson"
-      ],
-      "cast": [
-        "Elijah Wood",
-        "Ian McKellen",
-        "Viggo Mortensen"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-26",
-          "time": "20:00",
-          "label": "8:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2133",
-          "tags": [
-            "4K"
-          ]
-        },
-        {
-          "date": "2026-12-27",
-          "time": "13:00",
-          "label": "1:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2134",
-          "tags": [
-            "4K",
-            "LastChance"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 258,
-      "slug": "little-women",
-      "title": "Little Women",
-      "url": "https://filmhouse.sg/film/258/little-women",
-      "poster": "https://cdn.taposapp.com/poster/600x900/QLLM5R2OdUSJfad_wlu_RCOQGw9_xdUo_5IMoIwlCH0.jpg",
-      "year": null,
-      "runtime": "135mins",
-      "rating": "PG",
-      "genre": "Drama",
-      "directors": [
-        "Greta Gerwig"
-      ],
-      "cast": [
-        "Saoirse Ronan",
-        "Emma Watson",
-        "Florence Pugh"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-26",
-          "time": "20:30",
-          "label": "8:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2086",
-          "tags": [
-            "LastChance"
-          ]
-        },
-        {
-          "date": "2027-01-05",
-          "time": "20:30",
-          "label": "8:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2342",
           "tags": []
         }
       ]
@@ -940,6 +741,74 @@
       ]
     },
     {
+      "id": 238,
+      "slug": "all-of-a-sudden",
+      "title": "All of a Sudden",
+      "url": "https://filmhouse.sg/film/238/all-of-a-sudden",
+      "poster": "https://cdn.taposapp.com/poster/600x900/7E2YtV8CD6mZqQmUKkTVsBUwWeQf2BGdoGvPiRl09pI.jpg",
+      "year": null,
+      "runtime": "196mins",
+      "rating": "PG",
+      "genre": "Drama",
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "cast": [
+        "Virginie Efira",
+        "Tao Okamoto",
+        "Kyōzō Nagatsuka"
+      ],
+      "showings": [
+        {
+          "date": "2027-01-05",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2345",
+          "tags": [
+            "4K"
+          ]
+        },
+        {
+          "date": "2027-01-06",
+          "time": "19:00",
+          "label": "7:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2347",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": 258,
+      "slug": "little-women",
+      "title": "Little Women",
+      "url": "https://filmhouse.sg/film/258/little-women",
+      "poster": "https://cdn.taposapp.com/poster/600x900/QLLM5R2OdUSJfad_wlu_RCOQGw9_xdUo_5IMoIwlCH0.jpg",
+      "year": null,
+      "runtime": "135mins",
+      "rating": "PG",
+      "genre": "Drama",
+      "directors": [
+        "Greta Gerwig"
+      ],
+      "cast": [
+        "Saoirse Ronan",
+        "Emma Watson",
+        "Florence Pugh"
+      ],
+      "showings": [
+        {
+          "date": "2027-01-05",
+          "time": "20:30",
+          "label": "8:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2342",
+          "tags": []
+        }
+      ]
+    },
+    {
       "id": 236,
       "slug": "wildwood",
       "title": "Wildwood",
@@ -1292,6 +1161,43 @@
           "label": "8:30 pm",
           "soldOut": true,
           "bookUrl": null,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": 284,
+      "slug": "red-sorghum",
+      "title": "Red Sorghum",
+      "url": "https://filmhouse.sg/film/284/red-sorghum",
+      "poster": "https://cdn.taposapp.com/poster/600x900/aftPoDeaTBEXF65ilbXMkbcF1KP_DH24C4nFUmP1ZoY.jpg",
+      "year": "1987",
+      "runtime": "91mins",
+      "rating": "PG",
+      "genre": "Drama",
+      "directors": [
+        "Zhang Yimou"
+      ],
+      "cast": [
+        "Gong Li",
+        "Jiang Wen",
+        "Teng Rujun"
+      ],
+      "showings": [
+        {
+          "date": "2027-01-23",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2336",
+          "tags": []
+        },
+        {
+          "date": "2027-01-30",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2337",
           "tags": []
         }
       ]
