@@ -1,68 +1,7 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-12-25T14:44:05.667Z",
+  "scrapedAt": "2026-12-26T06:16:01.686Z",
   "films": [
-    {
-      "id": 253,
-      "slug": "the-lord-of-the-rings-the-fellowship-of-the-ring",
-      "title": "The Lord of the Rings: The Fellowship of the Ring",
-      "url": "https://filmhouse.sg/film/253/the-lord-of-the-rings-the-fellowship-of-the-ring",
-      "poster": "https://cdn.taposapp.com/poster/600x900/ADEAdEk1Fc93S2rAEahX5H7hd62-lJxA0dLHWXYMd3E.jpg",
-      "year": null,
-      "runtime": "179mins",
-      "rating": "PG",
-      "genre": "Action/Adventure",
-      "directors": [
-        "Peter Jackson"
-      ],
-      "cast": [
-        "Elijah Wood",
-        "Ian McKellen",
-        "Viggo Mortensen"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-26",
-          "time": "12:00",
-          "label": "12:00 pm",
-          "soldOut": true,
-          "bookUrl": null,
-          "tags": [
-            "4K",
-            "LastChance"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 254,
-      "slug": "paprika",
-      "title": "Paprika",
-      "url": "https://filmhouse.sg/film/254/paprika",
-      "poster": "https://cdn.taposapp.com/poster/600x900/kQmsEYLLgcJMbDif2Mv5EuGIRoqLOfa4oqJxnud3_ms.jpg",
-      "year": null,
-      "runtime": "90mins",
-      "rating": "NC16",
-      "genre": "Animation",
-      "directors": [
-        "Satoshi Kon"
-      ],
-      "cast": [
-        "Megumi Hayashibara",
-        "Tohru Emori",
-        "Katsunosuke Hori"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-26",
-          "time": "13:30",
-          "label": "1:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2265",
-          "tags": []
-        }
-      ]
-    },
     {
       "id": 273,
       "slug": "evil-does-not-exist",
