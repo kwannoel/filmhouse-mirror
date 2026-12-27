@@ -1,233 +1,7 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-12-27T07:51:14.625Z",
+  "scrapedAt": "2026-12-27T14:56:53.524Z",
   "films": [
-    {
-      "id": 220,
-      "slug": "fjord",
-      "title": "Fjord",
-      "url": "https://filmhouse.sg/film/220/fjord",
-      "poster": "https://cdn.taposapp.com/poster/600x900/z_tZnLzzvZlceIGAaOPw8sHLkLVZ9-97o0JDSJj_L7M.jpg",
-      "year": "2026",
-      "runtime": "146mins",
-      "rating": "NC16",
-      "genre": "Drama",
-      "directors": [
-        "Cristian Mungiu"
-      ],
-      "cast": [
-        "Sebastian Stan",
-        "Renate Reinsve",
-        "Lisa Carlehed"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-27",
-          "time": "16:30",
-          "label": "4:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2295",
-          "tags": []
-        },
-        {
-          "date": "2027-01-02",
-          "time": "20:15",
-          "label": "8:15 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2338",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 227,
-      "slug": "look-back",
-      "title": "Look Back",
-      "url": "https://filmhouse.sg/film/227/look-back",
-      "poster": "https://cdn.taposapp.com/poster/600x900/YejRB0CCIF89tsPfjS4Z3ei643tMVpgm8Bhd-yNspCA.jpg",
-      "year": "2026",
-      "runtime": "100mins",
-      "rating": "PG",
-      "genre": "Drama",
-      "directors": [
-        "Hirokazu Kore-eda"
-      ],
-      "cast": [
-        "Natsuki Deguchi",
-        "Aju Makita",
-        "Fuuri Nanase"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-27",
-          "time": "17:00",
-          "label": "5:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2297",
-          "tags": []
-        },
-        {
-          "date": "2027-01-03",
-          "time": "20:30",
-          "label": "8:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2340",
-          "tags": []
-        },
-        {
-          "date": "2027-01-05",
-          "time": "16:30",
-          "label": "4:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2344",
-          "tags": [
-            "4K"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 256,
-      "slug": "carol",
-      "title": "Carol",
-      "url": "https://filmhouse.sg/film/256/carol",
-      "poster": "https://cdn.taposapp.com/poster/600x900/QpHWDZcD43EqIsKWqvc87DhhhITvjJqk-YFm1bNdWZk.jpg",
-      "year": null,
-      "runtime": "118mins",
-      "rating": "R21",
-      "genre": "Drama",
-      "directors": [
-        "Todd Haynes"
-      ],
-      "cast": [
-        "Cate Blanchett",
-        "Rooney Mara",
-        "Kyle Chandler"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-27",
-          "time": "17:30",
-          "label": "5:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2071",
-          "tags": []
-        },
-        {
-          "date": "2027-01-03",
-          "time": "14:30",
-          "label": "2:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2270",
-          "tags": []
-        },
-        {
-          "date": "2027-01-09",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2271",
-          "tags": [
-            "LastChance"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 271,
-      "slug": "ryuichi-sakamoto-opus",
-      "title": "Ryuichi Sakamoto | Opus",
-      "url": "https://filmhouse.sg/film/271/ryuichi-sakamoto-opus",
-      "poster": "https://cdn.taposapp.com/poster/600x900/U-AZOGjAwJZFHtXOjS-kqicNb_yBKmgPdVXZWgI0bjA.jpg",
-      "year": null,
-      "runtime": "103mins",
-      "rating": "G",
-      "genre": null,
-      "directors": [
-        "Neo Sora"
-      ],
-      "cast": [
-        "Ryuichi Sakamoto"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-27",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2170",
-          "tags": []
-        },
-        {
-          "date": "2027-01-17",
-          "time": "16:30",
-          "label": "4:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2171",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 223,
-      "slug": "the-house-on-the-moon",
-      "title": "The House on the Moon",
-      "url": "https://filmhouse.sg/film/223/the-house-on-the-moon",
-      "poster": "https://cdn.taposapp.com/poster/600x900/RKoSUfT5BljQXG5Gd8PBUDPqo5RgVU8OfO1oDvd1jHk.jpg",
-      "year": "2026",
-      "runtime": "104mins",
-      "rating": "NC16",
-      "genre": "Action/Adventure",
-      "directors": [
-        "Nelson Yeo"
-      ],
-      "cast": [
-        "Lim Shi-An",
-        "Dominick Rustam-Chartrand",
-        "Akira Huang"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-27",
-          "time": "20:00",
-          "label": "8:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2296",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 272,
-      "slug": "wheel-of-fortune-and-fantasy",
-      "title": "Wheel of Fortune and Fantasy",
-      "url": "https://filmhouse.sg/film/272/wheel-of-fortune-and-fantasy",
-      "poster": "https://cdn.taposapp.com/poster/600x900/6XcFaznM9GNKBKHmTCSiIkztT7PbEQHDKmm89M8TjTw.jpg",
-      "year": null,
-      "runtime": "121mins",
-      "rating": "M18",
-      "genre": "Drama",
-      "directors": [
-        "Ryusuke Hamaguchi"
-      ],
-      "cast": [
-        "Kotone Furukawa",
-        "Ayumu Nakajima",
-        "Hyunri"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-27",
-          "time": "20:30",
-          "label": "8:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2298",
-          "tags": [
-            "LastChance"
-          ]
-        }
-      ]
-    },
     {
       "id": 250,
       "slug": "nausica-of-the-valley-of-the-wind",
@@ -479,6 +253,35 @@
       ]
     },
     {
+      "id": 220,
+      "slug": "fjord",
+      "title": "Fjord",
+      "url": "https://filmhouse.sg/film/220/fjord",
+      "poster": "https://cdn.taposapp.com/poster/600x900/z_tZnLzzvZlceIGAaOPw8sHLkLVZ9-97o0JDSJj_L7M.jpg",
+      "year": "2026",
+      "runtime": "146mins",
+      "rating": "NC16",
+      "genre": "Drama",
+      "directors": [
+        "Cristian Mungiu"
+      ],
+      "cast": [
+        "Sebastian Stan",
+        "Renate Reinsve",
+        "Lisa Carlehed"
+      ],
+      "showings": [
+        {
+          "date": "2027-01-02",
+          "time": "20:15",
+          "label": "8:15 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2338",
+          "tags": []
+        }
+      ]
+    },
+    {
       "id": 247,
       "slug": "ah-girl",
       "title": "Ah Girl",
@@ -588,6 +391,45 @@
       ]
     },
     {
+      "id": 256,
+      "slug": "carol",
+      "title": "Carol",
+      "url": "https://filmhouse.sg/film/256/carol",
+      "poster": "https://cdn.taposapp.com/poster/600x900/QpHWDZcD43EqIsKWqvc87DhhhITvjJqk-YFm1bNdWZk.jpg",
+      "year": null,
+      "runtime": "118mins",
+      "rating": "R21",
+      "genre": "Drama",
+      "directors": [
+        "Todd Haynes"
+      ],
+      "cast": [
+        "Cate Blanchett",
+        "Rooney Mara",
+        "Kyle Chandler"
+      ],
+      "showings": [
+        {
+          "date": "2027-01-03",
+          "time": "14:30",
+          "label": "2:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2270",
+          "tags": []
+        },
+        {
+          "date": "2027-01-09",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2271",
+          "tags": [
+            "LastChance"
+          ]
+        }
+      ]
+    },
+    {
       "id": 158,
       "slug": "we-are-all-strangers",
       "title": "We Are All Strangers",
@@ -689,6 +531,45 @@
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2339",
           "tags": []
+        }
+      ]
+    },
+    {
+      "id": 227,
+      "slug": "look-back",
+      "title": "Look Back",
+      "url": "https://filmhouse.sg/film/227/look-back",
+      "poster": "https://cdn.taposapp.com/poster/600x900/YejRB0CCIF89tsPfjS4Z3ei643tMVpgm8Bhd-yNspCA.jpg",
+      "year": "2026",
+      "runtime": "100mins",
+      "rating": "PG",
+      "genre": "Drama",
+      "directors": [
+        "Hirokazu Kore-eda"
+      ],
+      "cast": [
+        "Natsuki Deguchi",
+        "Aju Makita",
+        "Fuuri Nanase"
+      ],
+      "showings": [
+        {
+          "date": "2027-01-03",
+          "time": "20:30",
+          "label": "8:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2340",
+          "tags": []
+        },
+        {
+          "date": "2027-01-05",
+          "time": "16:30",
+          "label": "4:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2344",
+          "tags": [
+            "4K"
+          ]
         }
       ]
     },
@@ -1088,6 +969,33 @@
           "label": "2:00 pm",
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2317",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": 271,
+      "slug": "ryuichi-sakamoto-opus",
+      "title": "Ryuichi Sakamoto | Opus",
+      "url": "https://filmhouse.sg/film/271/ryuichi-sakamoto-opus",
+      "poster": "https://cdn.taposapp.com/poster/600x900/U-AZOGjAwJZFHtXOjS-kqicNb_yBKmgPdVXZWgI0bjA.jpg",
+      "year": null,
+      "runtime": "103mins",
+      "rating": "G",
+      "genre": null,
+      "directors": [
+        "Neo Sora"
+      ],
+      "cast": [
+        "Ryuichi Sakamoto"
+      ],
+      "showings": [
+        {
+          "date": "2027-01-17",
+          "time": "16:30",
+          "label": "4:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2171",
           "tags": []
         }
       ]
