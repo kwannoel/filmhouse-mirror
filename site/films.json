@@ -1,123 +1,7 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-12-26T13:28:19.244Z",
+  "scrapedAt": "2026-12-27T07:51:14.625Z",
   "films": [
-    {
-      "id": 269,
-      "slug": "the-lord-of-the-rings-the-return-of-the-king",
-      "title": "The Lord of the Rings: The Return of the King",
-      "url": "https://filmhouse.sg/film/269/the-lord-of-the-rings-the-return-of-the-king",
-      "poster": "https://cdn.taposapp.com/poster/600x900/0ltULaIANRCxuwROtJhW8qsHIbTaQU1o4Zxxj0wnTz4.jpg",
-      "year": null,
-      "runtime": "201mins",
-      "rating": "PG",
-      "genre": "Action/Adventure",
-      "directors": [
-        "Peter Jackson"
-      ],
-      "cast": [
-        "Elijah Wood",
-        "Ian McKellen",
-        "Viggo Mortensen"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-27",
-          "time": "13:00",
-          "label": "1:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2134",
-          "tags": [
-            "4K",
-            "LastChance"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 250,
-      "slug": "nausica-of-the-valley-of-the-wind",
-      "title": "Nausicaä of the Valley of the Wind",
-      "url": "https://filmhouse.sg/film/250/nausica-of-the-valley-of-the-wind",
-      "poster": "https://cdn.taposapp.com/poster/600x900/33MK6Ne1oREIrgiEEguFS8efPs2A3innIXuTDo8fajA.jpg",
-      "year": null,
-      "runtime": "117mins",
-      "rating": "PG",
-      "genre": "Animation",
-      "directors": [
-        "Hayao Miyazaki"
-      ],
-      "cast": [
-        "Sumi Shimamoto",
-        "Ichiro Nagai",
-        "Gorō Naya"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-27",
-          "time": "13:30",
-          "label": "1:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2123",
-          "tags": []
-        },
-        {
-          "date": "2027-01-02",
-          "time": "13:30",
-          "label": "1:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2299",
-          "tags": []
-        },
-        {
-          "date": "2027-01-06",
-          "time": "16:00",
-          "label": "4:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2346",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 232,
-      "slug": "amlie-25th-anniversary",
-      "title": "Amélie (25th Anniversary)",
-      "url": "https://filmhouse.sg/film/232/amlie-25th-anniversary",
-      "poster": "https://cdn.taposapp.com/poster/600x900/2skZm3Mts3h_uelrna7y5OwWNVidQ2t_-qIQbXlbFPw.jpg",
-      "year": "2001",
-      "runtime": "122mins",
-      "rating": "M18",
-      "genre": "Drama",
-      "directors": [
-        "Jean-Pierre Jeunet"
-      ],
-      "cast": [
-        "Audrey Tautou",
-        "Mathieu Kassovitz",
-        "Rufus"
-      ],
-      "showings": [
-        {
-          "date": "2026-12-27",
-          "time": "13:50",
-          "label": "1:50 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2188",
-          "tags": []
-        },
-        {
-          "date": "2027-01-02",
-          "time": "19:30",
-          "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2187",
-          "tags": [
-            "LastChance"
-          ]
-        }
-      ]
-    },
     {
       "id": 220,
       "slug": "fjord",
@@ -345,6 +229,43 @@
       ]
     },
     {
+      "id": 250,
+      "slug": "nausica-of-the-valley-of-the-wind",
+      "title": "Nausicaä of the Valley of the Wind",
+      "url": "https://filmhouse.sg/film/250/nausica-of-the-valley-of-the-wind",
+      "poster": "https://cdn.taposapp.com/poster/600x900/33MK6Ne1oREIrgiEEguFS8efPs2A3innIXuTDo8fajA.jpg",
+      "year": null,
+      "runtime": "117mins",
+      "rating": "PG",
+      "genre": "Animation",
+      "directors": [
+        "Hayao Miyazaki"
+      ],
+      "cast": [
+        "Sumi Shimamoto",
+        "Ichiro Nagai",
+        "Gorō Naya"
+      ],
+      "showings": [
+        {
+          "date": "2027-01-02",
+          "time": "13:30",
+          "label": "1:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2299",
+          "tags": []
+        },
+        {
+          "date": "2027-01-06",
+          "time": "16:00",
+          "label": "4:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2346",
+          "tags": []
+        }
+      ]
+    },
+    {
       "id": 252,
       "slug": "the-return",
       "title": "The Return",
@@ -523,6 +444,37 @@
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2275",
           "tags": []
+        }
+      ]
+    },
+    {
+      "id": 232,
+      "slug": "amlie-25th-anniversary",
+      "title": "Amélie (25th Anniversary)",
+      "url": "https://filmhouse.sg/film/232/amlie-25th-anniversary",
+      "poster": "https://cdn.taposapp.com/poster/600x900/2skZm3Mts3h_uelrna7y5OwWNVidQ2t_-qIQbXlbFPw.jpg",
+      "year": "2001",
+      "runtime": "122mins",
+      "rating": "M18",
+      "genre": "Drama",
+      "directors": [
+        "Jean-Pierre Jeunet"
+      ],
+      "cast": [
+        "Audrey Tautou",
+        "Mathieu Kassovitz",
+        "Rufus"
+      ],
+      "showings": [
+        {
+          "date": "2027-01-02",
+          "time": "19:30",
+          "label": "7:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2187",
+          "tags": [
+            "LastChance"
+          ]
         }
       ]
     },
