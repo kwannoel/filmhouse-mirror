@@ -1,6 +1,6 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-12-27T14:56:53.524Z",
+  "scrapedAt": "2026-12-28T21:35:45.460Z",
   "films": [
     {
       "id": 250,
@@ -933,6 +933,38 @@
           "soldOut": false,
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2320",
           "tags": []
+        }
+      ]
+    },
+    {
+      "id": 221,
+      "slug": "the-violinist-an-exclusive-tedxsingapore-community-screening-qa",
+      "title": "The Violinist: An Exclusive TEDxSingapore Community Screening + Q&A",
+      "url": "https://filmhouse.sg/film/221/the-violinist-an-exclusive-tedxsingapore-community-screening-qa",
+      "poster": "https://cdn.taposapp.com/poster/600x900/P43E4gdg_3KeK5hF4c3Bv1Kyqnnl1b6tSRChTmWTTjM.jpg",
+      "year": null,
+      "runtime": "114mins",
+      "rating": "PG",
+      "genre": "Animation",
+      "directors": [
+        "Ervin Han",
+        "Raúl García"
+      ],
+      "cast": [
+        "Tan Kheng Hua",
+        "Kazuya Tanabe",
+        "Adrian Pang"
+      ],
+      "showings": [
+        {
+          "date": "2027-01-17",
+          "time": "14:00",
+          "label": "2:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2350",
+          "tags": [
+            "Live Q&A"
+          ]
         }
       ]
     },
