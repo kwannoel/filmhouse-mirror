@@ -1,6 +1,6 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-12-30T08:34:08.608Z",
+  "scrapedAt": "2026-12-30T16:29:15.427Z",
   "films": [
     {
       "id": 250,
@@ -47,7 +47,7 @@
       "poster": "https://cdn.taposapp.com/poster/600x900/WTt7l4RRtI0WPNAdJbQw1aut53fI_G4wdMNEJf1p6xk.jpg",
       "year": null,
       "runtime": "111mins",
-      "rating": "TBA",
+      "rating": "PG",
       "genre": "Drama",
       "directors": [
         "Andrey Zvyagintsev"
@@ -941,7 +941,7 @@
       "slug": "the-violinist-an-exclusive-tedxsingapore-community-screening-qa",
       "title": "The Violinist: An Exclusive TEDxSingapore Community Screening + Q&A",
       "url": "https://filmhouse.sg/film/221/the-violinist-an-exclusive-tedxsingapore-community-screening-qa",
-      "poster": "https://cdn.taposapp.com/poster/600x900/P43E4gdg_3KeK5hF4c3Bv1Kyqnnl1b6tSRChTmWTTjM.jpg",
+      "poster": "https://cdn.taposapp.com/poster/600x900/drXt6F94pGvDjwfSQwY-xB65_tJaCjI0WYBzD97AQUM.jpg",
       "year": null,
       "runtime": "114mins",
       "rating": "PG",
