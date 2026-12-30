@@ -1,6 +1,6 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-12-28T21:35:45.460Z",
+  "scrapedAt": "2026-12-30T08:34:08.608Z",
   "films": [
     {
       "id": 250,
@@ -483,8 +483,8 @@
           "date": "2027-01-03",
           "time": "19:30",
           "label": "7:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2239",
+          "soldOut": true,
+          "bookUrl": null,
           "tags": []
         },
         {
