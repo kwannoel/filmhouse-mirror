@@ -1,6 +1,6 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-12-31T18:11:03.295Z",
+  "scrapedAt": "2026-12-31T23:44:30.467Z",
   "films": [
     {
       "id": 250,
@@ -352,8 +352,8 @@
           "date": "2027-01-09",
           "time": "16:30",
           "label": "4:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2283",
+          "soldOut": true,
+          "bookUrl": null,
           "tags": [
             "4K"
           ]
