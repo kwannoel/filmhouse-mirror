@@ -1,173 +1,7 @@
 {
   "source": "https://filmhouse.sg/films/",
-  "scrapedAt": "2026-12-31T23:44:30.467Z",
+  "scrapedAt": "2027-01-02T08:35:39.060Z",
   "films": [
-    {
-      "id": 250,
-      "slug": "nausica-of-the-valley-of-the-wind",
-      "title": "Nausicaä of the Valley of the Wind",
-      "url": "https://filmhouse.sg/film/250/nausica-of-the-valley-of-the-wind",
-      "poster": "https://cdn.taposapp.com/poster/600x900/33MK6Ne1oREIrgiEEguFS8efPs2A3innIXuTDo8fajA.jpg",
-      "year": null,
-      "runtime": "117mins",
-      "rating": "PG",
-      "genre": "Animation",
-      "directors": [
-        "Hayao Miyazaki"
-      ],
-      "cast": [
-        "Sumi Shimamoto",
-        "Ichiro Nagai",
-        "Gorō Naya"
-      ],
-      "showings": [
-        {
-          "date": "2027-01-02",
-          "time": "13:30",
-          "label": "1:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2299",
-          "tags": []
-        },
-        {
-          "date": "2027-01-06",
-          "time": "16:00",
-          "label": "4:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2346",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": 252,
-      "slug": "the-return",
-      "title": "The Return",
-      "url": "https://filmhouse.sg/film/252/the-return",
-      "poster": "https://cdn.taposapp.com/poster/600x900/WTt7l4RRtI0WPNAdJbQw1aut53fI_G4wdMNEJf1p6xk.jpg",
-      "year": null,
-      "runtime": "111mins",
-      "rating": "PG",
-      "genre": "Drama",
-      "directors": [
-        "Andrey Zvyagintsev"
-      ],
-      "cast": [
-        "Vladimir Garin",
-        "Konstantin Lavronenko",
-        "Nataliya Vdovina"
-      ],
-      "showings": [
-        {
-          "date": "2027-01-02",
-          "time": "13:30",
-          "label": "1:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2277",
-          "tags": [
-            "4K"
-          ]
-        },
-        {
-          "date": "2027-01-03",
-          "time": "17:00",
-          "label": "5:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2278",
-          "tags": [
-            "4K"
-          ]
-        },
-        {
-          "date": "2027-01-06",
-          "time": "20:00",
-          "label": "8:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2279",
-          "tags": [
-            "4K"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 255,
-      "slug": "merry-christmas-mr-lawrence",
-      "title": "Merry Christmas, Mr. Lawrence",
-      "url": "https://filmhouse.sg/film/255/merry-christmas-mr-lawrence",
-      "poster": "https://cdn.taposapp.com/poster/600x900/LDgEZcecRVfNZI67FqZtCSKVPADlEsertBip6p2l2DY.jpg",
-      "year": null,
-      "runtime": "124mins",
-      "rating": "PG13",
-      "genre": "Drama",
-      "directors": [
-        "Nagisa Ōshima"
-      ],
-      "cast": [
-        "David Bowie",
-        "Tom Conti",
-        "Ryuichi Sakamoto"
-      ],
-      "showings": [
-        {
-          "date": "2027-01-02",
-          "time": "14:30",
-          "label": "2:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2267",
-          "tags": []
-        },
-        {
-          "date": "2027-01-10",
-          "time": "13:30",
-          "label": "1:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2268",
-          "tags": []
-        },
-        {
-          "date": "2027-01-20",
-          "time": "20:00",
-          "label": "8:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2269",
-          "tags": [
-            "LastChance"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 260,
-      "slug": "tokyo-godfathers",
-      "title": "Tokyo Godfathers",
-      "url": "https://filmhouse.sg/film/260/tokyo-godfathers",
-      "poster": "https://cdn.taposapp.com/poster/600x900/1dpCdlHn9kgfbIqsyx7tQhNR7xGBimZpzQEv7pUOSLU.jpg",
-      "year": "2003",
-      "runtime": "92mins",
-      "rating": "PG",
-      "genre": "Animation",
-      "directors": [
-        "Satoshi Kon"
-      ],
-      "cast": [
-        "Aya Okamoto",
-        "Yoshiaki Umegaki",
-        "Tohru Emori"
-      ],
-      "showings": [
-        {
-          "date": "2027-01-02",
-          "time": "16:30",
-          "label": "4:30 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2190",
-          "tags": [
-            "LastChance"
-          ]
-        }
-      ]
-    },
     {
       "id": 239,
       "slug": "minotaur",
@@ -191,8 +25,8 @@
           "date": "2027-01-02",
           "time": "17:00",
           "label": "5:00 pm",
-          "soldOut": false,
-          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2272",
+          "soldOut": true,
+          "bookUrl": null,
           "tags": []
         },
         {
@@ -460,6 +294,47 @@
       ]
     },
     {
+      "id": 252,
+      "slug": "the-return",
+      "title": "The Return",
+      "url": "https://filmhouse.sg/film/252/the-return",
+      "poster": "https://cdn.taposapp.com/poster/600x900/WTt7l4RRtI0WPNAdJbQw1aut53fI_G4wdMNEJf1p6xk.jpg",
+      "year": null,
+      "runtime": "111mins",
+      "rating": "PG",
+      "genre": "Drama",
+      "directors": [
+        "Andrey Zvyagintsev"
+      ],
+      "cast": [
+        "Vladimir Garin",
+        "Konstantin Lavronenko",
+        "Nataliya Vdovina"
+      ],
+      "showings": [
+        {
+          "date": "2027-01-03",
+          "time": "17:00",
+          "label": "5:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2278",
+          "tags": [
+            "4K"
+          ]
+        },
+        {
+          "date": "2027-01-06",
+          "time": "20:00",
+          "label": "8:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2279",
+          "tags": [
+            "4K"
+          ]
+        }
+      ]
+    },
+    {
       "id": 195,
       "slug": "the-violinist",
       "title": "The Violinist",
@@ -650,6 +525,35 @@
       ]
     },
     {
+      "id": 250,
+      "slug": "nausica-of-the-valley-of-the-wind",
+      "title": "Nausicaä of the Valley of the Wind",
+      "url": "https://filmhouse.sg/film/250/nausica-of-the-valley-of-the-wind",
+      "poster": "https://cdn.taposapp.com/poster/600x900/33MK6Ne1oREIrgiEEguFS8efPs2A3innIXuTDo8fajA.jpg",
+      "year": null,
+      "runtime": "117mins",
+      "rating": "PG",
+      "genre": "Animation",
+      "directors": [
+        "Hayao Miyazaki"
+      ],
+      "cast": [
+        "Sumi Shimamoto",
+        "Ichiro Nagai",
+        "Gorō Naya"
+      ],
+      "showings": [
+        {
+          "date": "2027-01-06",
+          "time": "16:00",
+          "label": "4:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2346",
+          "tags": []
+        }
+      ]
+    },
+    {
       "id": 236,
       "slug": "wildwood",
       "title": "Wildwood",
@@ -719,9 +623,9 @@
     },
     {
       "id": 279,
-      "slug": "blade-runner",
-      "title": "Blade Runner",
-      "url": "https://filmhouse.sg/film/279/blade-runner",
+      "slug": "blade-runner-the-final-cut",
+      "title": "Blade Runner: The Final Cut",
+      "url": "https://filmhouse.sg/film/279/blade-runner-the-final-cut",
       "poster": "https://cdn.taposapp.com/poster/600x900/icP24cm5Wqr7sk8NGDMZN7AJFVMhvphblyy0LjSaQGU.jpg",
       "year": null,
       "runtime": "118mins",
@@ -895,6 +799,45 @@
           "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2327",
           "tags": [
             "4K"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 255,
+      "slug": "merry-christmas-mr-lawrence",
+      "title": "Merry Christmas, Mr. Lawrence",
+      "url": "https://filmhouse.sg/film/255/merry-christmas-mr-lawrence",
+      "poster": "https://cdn.taposapp.com/poster/600x900/LDgEZcecRVfNZI67FqZtCSKVPADlEsertBip6p2l2DY.jpg",
+      "year": null,
+      "runtime": "124mins",
+      "rating": "PG13",
+      "genre": "Drama",
+      "directors": [
+        "Nagisa Ōshima"
+      ],
+      "cast": [
+        "David Bowie",
+        "Tom Conti",
+        "Ryuichi Sakamoto"
+      ],
+      "showings": [
+        {
+          "date": "2027-01-10",
+          "time": "13:30",
+          "label": "1:30 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2268",
+          "tags": []
+        },
+        {
+          "date": "2027-01-20",
+          "time": "20:00",
+          "label": "8:00 pm",
+          "soldOut": false,
+          "bookUrl": "https://filmhouse.sg/filmhouse-singapore/booknow/2269",
+          "tags": [
+            "LastChance"
           ]
         }
       ]
